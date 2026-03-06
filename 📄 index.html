@@ -1,0 +1,3599 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 24.8.0.3 (Windows)"/>
+	<meta name="created" content="2026-03-05T20:00:18.854000000"/>
+	<meta name="changed" content="2026-03-05T20:05:23.994000000"/>
+</head>
+<body lang="pt-BR" dir="ltr"><p>&lt;!DOCTYPE html&gt;<br/>
+&lt;html
+lang=&quot;pt-BR&quot;&gt;<br/>
+&lt;head&gt;<br/>
+    &lt;meta
+charset=&quot;UTF-8&quot;&gt;<br/>
+    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;<br/>
+  
+ &lt;title&gt;✨ Celestial Radio TV Web - A Rádio do Céu na
+Terra&lt;/title&gt;<br/>
+    &lt;meta name=&quot;description&quot;
+content=&quot;Celestial Radio TV Web - Música 24h, programação
+especial, ao vivo pela internet&quot;&gt;<br/>
+    &lt;link
+rel=&quot;stylesheet&quot;
+href=&quot;https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css&quot;&gt;<br/>
+
+   &lt;link
+href=&quot;https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&amp;family=Poppins:wght@300;400;500;600;700;800&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;display=swap&quot;
+rel=&quot;stylesheet&quot;&gt;<br/>
+    <br/>
+    &lt;style&gt;<br/>
+/*
+=============================================<br/>
+   ✨ CELESTIAL
+RADIO TV WEB - CSS COMPLETO 3D<br/>
+  
+============================================= */<br/>
+<br/>
+* {
+margin: 0; padding: 0; box-sizing: border-box; }<br/>
+<br/>
+:root {<br/>
+
+   --celestial-1: #7B2FBE;<br/>
+    --celestial-2: #3B82F6;<br/>
+   
+--celestial-3: #06B6D4;<br/>
+    --celestial-4: #8B5CF6;<br/>
+   
+--gold: #FFD700;<br/>
+    --gold-light: #FFED4A;<br/>
+   
+--neon-pink: #FF006E;<br/>
+    --neon-blue: #00D4FF;<br/>
+   
+--neon-purple: #B24BF3;<br/>
+    --dark-bg: #030014;<br/>
+   
+--dark-card: #0A0A1A;<br/>
+    --dark-surface: #111127;<br/>
+   
+--glass: rgba(255, 255, 255, 0.03);<br/>
+    --glass-border:
+rgba(255, 255, 255, 0.08);<br/>
+    --text-primary: #FFFFFF;<br/>
+   
+--text-secondary: rgba(255, 255, 255, 0.6);<br/>
+    --gradient-main:
+linear-gradient(135deg, #7B2FBE, #3B82F6, #06B6D4);<br/>
+   
+--gradient-gold: linear-gradient(135deg, #FFD700, #FF8C00, #FFD700);<br/>
+
+   --gradient-neon: linear-gradient(135deg, #FF006E, #B24BF3,
+#00D4FF);<br/>
+    --shadow-glow: 0 0 40px rgba(123, 47, 190, 0.3);<br/>
+
+   --shadow-gold: 0 0 30px rgba(255, 215, 0, 0.3);<br/>
+}<br/>
+<br/>
+body
+{<br/>
+    font-family: 'Poppins', sans-serif;<br/>
+    background:
+var(--dark-bg);<br/>
+    color: var(--text-primary);<br/>
+   
+overflow-x: hidden;<br/>
+    scroll-behavior: smooth;<br/>
+}<br/>
+<br/>
+/*
+Scrollbar */<br/>
+::-webkit-scrollbar { width: 6px;
+}<br/>
+::-webkit-scrollbar-track { background: var(--dark-bg);
+}<br/>
+::-webkit-scrollbar-thumb { background: var(--celestial-1);
+border-radius: 3px; }<br/>
+<br/>
+::selection { background:
+var(--celestial-1); color: white; }<br/>
+<br/>
+a { text-decoration:
+none; color: inherit; }<br/>
+.container { max-width: 1300px; margin:
+0 auto; padding: 0 20px; }<br/>
+<br/>
+/* ===== STARS BACKGROUND =====
+*/<br/>
+.stars-bg {<br/>
+    position: fixed;<br/>
+    top: 0; left:
+0;<br/>
+    width: 100%; height: 100%;<br/>
+    z-index: 0;<br/>
+   
+pointer-events: none;<br/>
+    overflow: hidden;<br/>
+}<br/>
+<br/>
+.stars-bg
+.star {<br/>
+    position: absolute;<br/>
+    background: white;<br/>
+
+   border-radius: 50%;<br/>
+    animation: twinkle var(--duration)
+ease-in-out infinite;<br/>
+}<br/>
+<br/>
+@keyframes twinkle {<br/>
+   
+0%, 100% { opacity: 0.2; transform: scale(0.8); }<br/>
+    50% {
+opacity: 1; transform: scale(1.2); }<br/>
+}<br/>
+<br/>
+/* =====
+NEBULA EFFECTS ===== */<br/>
+.nebula {<br/>
+    position: fixed;<br/>
+
+   border-radius: 50%;<br/>
+    filter: blur(80px);<br/>
+    z-index:
+0;<br/>
+    pointer-events: none;<br/>
+    animation: nebula-float
+20s ease-in-out infinite;<br/>
+}<br/>
+<br/>
+.nebula-1 {<br/>
+   
+width: 600px; height: 600px;<br/>
+    background:
+radial-gradient(circle, rgba(123, 47, 190, 0.15), transparent);<br/>
+
+   top: -200px; right: -200px;<br/>
+}<br/>
+<br/>
+.nebula-2 {<br/>
+   
+width: 500px; height: 500px;<br/>
+    background:
+radial-gradient(circle, rgba(59, 130, 246, 0.1), transparent);<br/>
+ 
+  bottom: -200px; left: -200px;<br/>
+    animation-delay:
+-10s;<br/>
+}<br/>
+<br/>
+.nebula-3 {<br/>
+    width: 400px; height:
+400px;<br/>
+    background: radial-gradient(circle, rgba(6, 182, 212,
+0.08), transparent);<br/>
+    top: 50%; left: 50%;<br/>
+   
+transform: translate(-50%, -50%);<br/>
+    animation-delay:
+-5s;<br/>
+}<br/>
+<br/>
+@keyframes nebula-float {<br/>
+    0%, 100% {
+transform: translate(0, 0) scale(1); }<br/>
+    33% { transform:
+translate(30px, -20px) scale(1.1); }<br/>
+    66% { transform:
+translate(-20px, 30px) scale(0.95); }<br/>
+}<br/>
+<br/>
+/* =====
+HEADER ===== */<br/>
+.header {<br/>
+    position: fixed;<br/>
+   
+top: 0; left: 0; right: 0;<br/>
+    z-index: 1000;<br/>
+    padding:
+12px 0;<br/>
+    transition: all 0.4s ease;<br/>
+    background:
+rgba(3, 0, 20, 0.6);<br/>
+    backdrop-filter: blur(30px);<br/>
+   
+-webkit-backdrop-filter: blur(30px);<br/>
+    border-bottom: 1px
+solid rgba(255, 255, 255, 0.05);<br/>
+}<br/>
+<br/>
+.header.scrolled
+{<br/>
+    padding: 8px 0;<br/>
+    background: rgba(3, 0, 20,
+0.95);<br/>
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);<br/>
+}<br/>
+<br/>
+.header
+.container {<br/>
+    display: flex;<br/>
+    justify-content:
+space-between;<br/>
+    align-items: center;<br/>
+}<br/>
+<br/>
+.logo-area
+{<br/>
+    display: flex;<br/>
+    align-items: center;<br/>
+    gap:
+12px;<br/>
+}<br/>
+<br/>
+.logo-icon {<br/>
+    width: 55px; height:
+55px;<br/>
+    border-radius: 15px;<br/>
+    background:
+var(--gradient-main);<br/>
+    display: flex; align-items: center;
+justify-content: center;<br/>
+    font-size: 1.5rem;<br/>
+   
+position: relative;<br/>
+    box-shadow: var(--shadow-glow);<br/>
+   
+animation: logo-pulse 3s ease-in-out infinite;<br/>
+    transform:
+perspective(500px) rotateY(-5deg);<br/>
+}<br/>
+<br/>
+@keyframes
+logo-pulse {<br/>
+    0%, 100% { box-shadow: 0 0 20px rgba(123, 47,
+190, 0.4); }<br/>
+    50% { box-shadow: 0 0 40px rgba(123, 47, 190,
+0.7), 0 0 80px rgba(59, 130, 246, 0.3); }<br/>
+}<br/>
+<br/>
+.logo-text
+h1 {<br/>
+    font-family: 'Orbitron', sans-serif;<br/>
+   
+font-size: 1.1rem;<br/>
+    font-weight: 800;<br/>
+    background:
+var(--gradient-main);<br/>
+    -webkit-background-clip: text;<br/>
+  
+ -webkit-text-fill-color: transparent;<br/>
+    background-clip:
+text;<br/>
+    line-height: 1.2;<br/>
+    letter-spacing:
+2px;<br/>
+}<br/>
+<br/>
+.logo-text span {<br/>
+    font-size: 0.6rem;<br/>
+
+   color: var(--gold);<br/>
+    letter-spacing: 4px;<br/>
+   
+text-transform: uppercase;<br/>
+    font-weight: 600;<br/>
+}<br/>
+<br/>
+.nav
+{ display: flex; gap: 8px; }<br/>
+<br/>
+.nav a {<br/>
+    padding:
+8px 18px;<br/>
+    border-radius: 25px;<br/>
+    font-size: 0.85rem;<br/>
+
+   font-weight: 500;<br/>
+    color: var(--text-secondary);<br/>
+   
+transition: all 0.3s;<br/>
+    position: relative;<br/>
+}<br/>
+<br/>
+.nav
+a:hover, .nav a.active {<br/>
+    color: white;<br/>
+    background:
+rgba(123, 47, 190, 0.2);<br/>
+}<br/>
+<br/>
+.nav a.active::after {<br/>
+
+   content: '';<br/>
+    position: absolute;<br/>
+    bottom: -2px;<br/>
+
+   left: 50%; transform: translateX(-50%);<br/>
+    width: 20px;
+height: 3px;<br/>
+    background: var(--gradient-main);<br/>
+   
+border-radius: 2px;<br/>
+}<br/>
+<br/>
+.menu-toggle {<br/>
+   
+display: none;<br/>
+    font-size: 1.5rem;<br/>
+    cursor: pointer;<br/>
+
+   color: white;<br/>
+    background: none; border: none;<br/>
+   
+padding: 5px;<br/>
+}<br/>
+<br/>
+/* ===== HERO 3D ===== */<br/>
+.hero
+{<br/>
+    min-height: 100vh;<br/>
+    display: flex;<br/>
+   
+align-items: center;<br/>
+    justify-content: center;<br/>
+   
+text-align: center;<br/>
+    position: relative;<br/>
+    z-index:
+1;<br/>
+    padding: 120px 20px 80px;<br/>
+    perspective:
+1000px;<br/>
+}<br/>
+<br/>
+.hero-content {<br/>
+    max-width: 900px;<br/>
+
+   animation: hero-appear 1.5s ease-out;<br/>
+}<br/>
+<br/>
+@keyframes
+hero-appear {<br/>
+    from { opacity: 0; transform: translateY(50px)
+scale(0.95); }<br/>
+    to { opacity: 1; transform: translateY(0)
+scale(1); }<br/>
+}<br/>
+<br/>
+.hero-badge {<br/>
+    display:
+inline-flex;<br/>
+    align-items: center;<br/>
+    gap: 8px;<br/>
+  
+ padding: 8px 20px;<br/>
+    border-radius: 50px;<br/>
+   
+background: rgba(255, 215, 0, 0.1);<br/>
+    border: 1px solid
+rgba(255, 215, 0, 0.3);<br/>
+    color: var(--gold);<br/>
+   
+font-size: 0.8rem;<br/>
+    font-weight: 600;<br/>
+   
+letter-spacing: 2px;<br/>
+    text-transform: uppercase;<br/>
+   
+margin-bottom: 30px;<br/>
+    animation: badge-glow 2s ease-in-out
+infinite;<br/>
+}<br/>
+<br/>
+@keyframes badge-glow {<br/>
+    0%, 100%
+{ box-shadow: 0 0 10px rgba(255, 215, 0, 0.1); }<br/>
+    50% {
+box-shadow: 0 0 25px rgba(255, 215, 0, 0.2); }<br/>
+}<br/>
+<br/>
+.hero-title
+{<br/>
+    font-family: 'Orbitron', sans-serif;<br/>
+    font-size:
+4.5rem;<br/>
+    font-weight: 900;<br/>
+    line-height: 1.1;<br/>
+  
+ margin-bottom: 15px;<br/>
+    letter-spacing: 3px;<br/>
+}<br/>
+<br/>
+.hero-title
+.gradient-text {<br/>
+    background: var(--gradient-main);<br/>
+   
+-webkit-background-clip: text;<br/>
+    -webkit-text-fill-color:
+transparent;<br/>
+    background-clip: text;<br/>
+    display:
+block;<br/>
+}<br/>
+<br/>
+.hero-title .gold-text {<br/>
+   
+background: var(--gradient-gold);<br/>
+    -webkit-background-clip:
+text;<br/>
+    -webkit-text-fill-color: transparent;<br/>
+   
+background-clip: text;<br/>
+    font-size: 2rem;<br/>
+    display:
+block;<br/>
+    margin-top: 10px;<br/>
+    letter-spacing:
+8px;<br/>
+}<br/>
+<br/>
+.hero-subtitle {<br/>
+    font-size: 1.2rem;<br/>
+
+   color: var(--text-secondary);<br/>
+    margin-bottom: 40px;<br/>
+ 
+  max-width: 600px;<br/>
+    margin-left: auto;<br/>
+   
+margin-right: auto;<br/>
+    line-height: 1.8;<br/>
+}<br/>
+<br/>
+.hero-stats
+{<br/>
+    display: flex;<br/>
+    justify-content: center;<br/>
+   
+gap: 40px;<br/>
+    margin-bottom: 40px;<br/>
+    flex-wrap:
+wrap;<br/>
+}<br/>
+<br/>
+.hero-stat {<br/>
+    text-align: center;<br/>
+
+   padding: 20px 30px;<br/>
+    border-radius: 20px;<br/>
+   
+background: var(--glass);<br/>
+    border: 1px solid
+var(--glass-border);<br/>
+    backdrop-filter: blur(10px);<br/>
+   
+min-width: 140px;<br/>
+    transition: all 0.3s;<br/>
+    transform:
+perspective(500px) rotateX(2deg);<br/>
+}<br/>
+<br/>
+.hero-stat:hover
+{<br/>
+    transform: perspective(500px) rotateX(0deg)
+translateY(-5px);<br/>
+    border-color: var(--celestial-1);<br/>
+   
+box-shadow: var(--shadow-glow);<br/>
+}<br/>
+<br/>
+.hero-stat
+.stat-number {<br/>
+    font-family: 'Orbitron', sans-serif;<br/>
+   
+font-size: 1.8rem;<br/>
+    font-weight: 800;<br/>
+    background:
+var(--gradient-main);<br/>
+    -webkit-background-clip: text;<br/>
+  
+ -webkit-text-fill-color: transparent;<br/>
+    background-clip:
+text;<br/>
+}<br/>
+<br/>
+.hero-stat .stat-label {<br/>
+    font-size:
+0.75rem;<br/>
+    color: var(--text-secondary);<br/>
+    margin-top:
+5px;<br/>
+    text-transform: uppercase;<br/>
+    letter-spacing:
+1px;<br/>
+}<br/>
+<br/>
+.hero-buttons {<br/>
+    display: flex;<br/>
+ 
+  gap: 15px;<br/>
+    justify-content: center;<br/>
+    flex-wrap:
+wrap;<br/>
+}<br/>
+<br/>
+.btn-primary {<br/>
+    display:
+inline-flex;<br/>
+    align-items: center;<br/>
+    gap: 10px;<br/>
+ 
+  padding: 16px 40px;<br/>
+    border-radius: 50px;<br/>
+   
+background: var(--gradient-main);<br/>
+    color: white;<br/>
+   
+font-family: 'Poppins', sans-serif;<br/>
+    font-size: 1rem;<br/>
+  
+ font-weight: 600;<br/>
+    border: none;<br/>
+    cursor: pointer;<br/>
+
+   transition: all 0.3s;<br/>
+    box-shadow: 0 5px 30px rgba(123,
+47, 190, 0.4);<br/>
+    position: relative;<br/>
+    overflow:
+hidden;<br/>
+    text-transform: uppercase;<br/>
+    letter-spacing:
+1px;<br/>
+}<br/>
+<br/>
+.btn-primary::before {<br/>
+    content: '';<br/>
+
+   position: absolute;<br/>
+    top: 0; left: -100%;<br/>
+    width:
+100%; height: 100%;<br/>
+    background: linear-gradient(90deg,
+transparent, rgba(255,255,255,0.2), transparent);<br/>
+   
+transition: left 0.5s;<br/>
+}<br/>
+<br/>
+.btn-primary:hover::before {
+left: 100%; }<br/>
+<br/>
+.btn-primary:hover {<br/>
+    transform:
+translateY(-3px) scale(1.02);<br/>
+    box-shadow: 0 10px 40px
+rgba(123, 47, 190, 0.6);<br/>
+}<br/>
+<br/>
+.btn-secondary {<br/>
+   
+display: inline-flex;<br/>
+    align-items: center;<br/>
+    gap:
+10px;<br/>
+    padding: 16px 40px;<br/>
+    border-radius: 50px;<br/>
+
+   background: transparent;<br/>
+    color: white;<br/>
+   
+font-family: 'Poppins', sans-serif;<br/>
+    font-size: 1rem;<br/>
+  
+ font-weight: 600;<br/>
+    border: 2px solid rgba(255, 255, 255,
+0.2);<br/>
+    cursor: pointer;<br/>
+    transition: all 0.3s;<br/>
+ 
+  text-transform: uppercase;<br/>
+    letter-spacing:
+1px;<br/>
+}<br/>
+<br/>
+.btn-secondary:hover {<br/>
+    border-color:
+var(--celestial-1);<br/>
+    background: rgba(123, 47, 190, 0.1);<br/>
+
+   transform: translateY(-3px);<br/>
+}<br/>
+<br/>
+/* ===== 3D ORB
+===== */<br/>
+.hero-3d-orb {<br/>
+    position: absolute;<br/>
+   
+width: 300px; height: 300px;<br/>
+    right: 5%;<br/>
+    top: 50%;<br/>
+
+   transform: translateY(-50%);<br/>
+    z-index: -1;<br/>
+   
+opacity: 0.6;<br/>
+}<br/>
+<br/>
+.orb-sphere {<br/>
+    width: 100%;
+height: 100%;<br/>
+    border-radius: 50%;<br/>
+    background:
+radial-gradient(circle at 30% 30%, <br/>
+        rgba(123, 47, 190,
+0.6), <br/>
+        rgba(59, 130, 246, 0.4), <br/>
+        rgba(6,
+182, 212, 0.2), <br/>
+        transparent);<br/>
+    box-shadow: <br/>
+
+       inset 0 0 60px rgba(123, 47, 190, 0.3),<br/>
+        0 0 80px
+rgba(123, 47, 190, 0.2),<br/>
+        0 0 120px rgba(59, 130, 246,
+0.1);<br/>
+    animation: orb-rotate 15s linear infinite;<br/>
+   
+position: relative;<br/>
+}<br/>
+<br/>
+.orb-ring {<br/>
+    position:
+absolute;<br/>
+    top: 50%; left: 50%;<br/>
+    transform:
+translate(-50%, -50%) rotateX(75deg);<br/>
+    width: 350px; height:
+350px;<br/>
+    border: 2px solid rgba(123, 47, 190, 0.3);<br/>
+   
+border-radius: 50%;<br/>
+    animation: ring-spin 10s linear
+infinite;<br/>
+}<br/>
+<br/>
+.orb-ring-2 {<br/>
+    animation:
+ring-spin 15s linear infinite reverse;<br/>
+    width: 400px; height:
+400px;<br/>
+    border-color: rgba(59, 130, 246, 0.2);<br/>
+   
+transform: translate(-50%, -50%) rotateX(75deg)
+rotateZ(45deg);<br/>
+}<br/>
+<br/>
+@keyframes orb-rotate {<br/>
+   
+from { transform: rotate(0deg); }<br/>
+    to { transform:
+rotate(360deg); }<br/>
+}<br/>
+<br/>
+@keyframes ring-spin {<br/>
+   
+from { transform: translate(-50%, -50%) rotateX(75deg) rotateZ(0deg);
+}<br/>
+    to { transform: translate(-50%, -50%) rotateX(75deg)
+rotateZ(360deg); }<br/>
+}<br/>
+<br/>
+/* ===== PLAYER SECTION =====
+*/<br/>
+.player-section {<br/>
+    position: relative;<br/>
+   
+z-index: 10;<br/>
+    margin-top: -60px;<br/>
+    padding-bottom:
+40px;<br/>
+}<br/>
+<br/>
+.player-card {<br/>
+    background:
+linear-gradient(145deg, rgba(10, 10, 30, 0.9), rgba(20, 10, 40,
+0.95));<br/>
+    border: 1px solid var(--glass-border);<br/>
+   
+border-radius: 30px;<br/>
+    padding: 40px;<br/>
+   
+backdrop-filter: blur(30px);<br/>
+    box-shadow: 0 25px 80px rgba(0,
+0, 0, 0.5);<br/>
+    position: relative;<br/>
+    overflow: hidden;<br/>
+
+   transform: perspective(1000px) rotateX(1deg);<br/>
+    transition:
+transform 0.5s;<br/>
+}<br/>
+<br/>
+.player-card:hover {<br/>
+   
+transform: perspective(1000px) rotateX(0deg);<br/>
+}<br/>
+<br/>
+.player-card::before
+{<br/>
+    content: '';<br/>
+    position: absolute;<br/>
+    top: 0;
+left: 0; right: 0;<br/>
+    height: 3px;<br/>
+    background:
+var(--gradient-main);<br/>
+}<br/>
+<br/>
+.player-card::after {<br/>
+  
+ content: '';<br/>
+    position: absolute;<br/>
+    top: -50%; right:
+-50%;<br/>
+    width: 100%; height: 100%;<br/>
+    background:
+radial-gradient(circle, rgba(123, 47, 190, 0.05), transparent);<br/>
+
+   pointer-events: none;<br/>
+}<br/>
+<br/>
+.player-layout {<br/>
+   
+display: flex;<br/>
+    align-items: center;<br/>
+    gap: 30px;<br/>
+
+   position: relative;<br/>
+    z-index: 2;<br/>
+}<br/>
+<br/>
+.album-art-3d
+{<br/>
+    width: 140px; height: 140px;<br/>
+    border-radius:
+25px;<br/>
+    background: var(--gradient-main);<br/>
+    display:
+flex; align-items: center; justify-content: center;<br/>
+   
+font-size: 3.5rem;<br/>
+    flex-shrink: 0;<br/>
+    position:
+relative;<br/>
+    transform: perspective(500px) rotateY(-10deg)
+rotateX(5deg);<br/>
+    box-shadow: <br/>
+        -10px 10px 30px
+rgba(0, 0, 0, 0.4),<br/>
+        0 0 40px rgba(123, 47, 190, 0.3);<br/>
+
+   transition: transform 0.5s;<br/>
+    animation: art-float 4s
+ease-in-out infinite;<br/>
+}<br/>
+<br/>
+.album-art-3d.playing {<br/>
+
+   animation: art-float 4s ease-in-out infinite, art-spin 8s linear
+infinite;<br/>
+}<br/>
+<br/>
+@keyframes art-float {<br/>
+    0%, 100%
+{ transform: perspective(500px) rotateY(-10deg) rotateX(5deg)
+translateY(0); }<br/>
+    50% { transform: perspective(500px)
+rotateY(-5deg) rotateX(2deg) translateY(-10px); }<br/>
+}<br/>
+<br/>
+@keyframes
+art-spin {<br/>
+    from { border-radius: 25px; }<br/>
+    25% {
+border-radius: 35px; }<br/>
+    50% { border-radius: 50%; }<br/>
+   
+75% { border-radius: 35px; }<br/>
+    to { border-radius: 25px;
+}<br/>
+}<br/>
+<br/>
+.album-art-3d .glow-ring {<br/>
+    position:
+absolute;<br/>
+    width: 110%; height: 110%;<br/>
+    border: 2px
+solid rgba(123, 47, 190, 0.4);<br/>
+    border-radius: inherit;<br/>
+
+   animation: glow-pulse 2s ease-in-out infinite;<br/>
+}<br/>
+<br/>
+@keyframes
+glow-pulse {<br/>
+    0%, 100% { transform: scale(1); opacity: 0.5;
+}<br/>
+    50% { transform: scale(1.1); opacity: 0;
+}<br/>
+}<br/>
+<br/>
+.track-details { flex: 1; }<br/>
+<br/>
+.live-indicator
+{<br/>
+    display: inline-flex;<br/>
+    align-items: center;<br/>
+ 
+  gap: 8px;<br/>
+    padding: 5px 15px;<br/>
+    border-radius:
+20px;<br/>
+    background: rgba(255, 0, 0, 0.15);<br/>
+    border:
+1px solid rgba(255, 0, 0, 0.3);<br/>
+    margin-bottom: 12px;<br/>
+  
+ font-size: 0.7rem;<br/>
+    text-transform: uppercase;<br/>
+   
+letter-spacing: 2px;<br/>
+    font-weight: 700;<br/>
+    color:
+#ff4444;<br/>
+}<br/>
+<br/>
+.live-dot {<br/>
+    width: 8px; height:
+8px;<br/>
+    background: #ff4444;<br/>
+    border-radius: 50%;<br/>
+
+   animation: blink 1s infinite;<br/>
+}<br/>
+<br/>
+@keyframes blink
+{<br/>
+    0%, 100% { opacity: 1; }<br/>
+    50% { opacity: 0.3;
+}<br/>
+}<br/>
+<br/>
+.track-title {<br/>
+    font-family:
+'Montserrat', sans-serif;<br/>
+    font-size: 1.8rem;<br/>
+   
+font-weight: 800;<br/>
+    color: white;<br/>
+    margin-bottom:
+5px;<br/>
+}<br/>
+<br/>
+.track-artist {<br/>
+    font-size: 1rem;<br/>
+
+   color: var(--text-secondary);<br/>
+    margin-bottom:
+5px;<br/>
+}<br/>
+<br/>
+.track-program {<br/>
+    font-size: 0.8rem;<br/>
+
+   color: var(--neon-blue);<br/>
+    font-weight:
+600;<br/>
+}<br/>
+<br/>
+.player-controls {<br/>
+    display: flex;<br/>
+
+   align-items: center;<br/>
+    gap: 25px;<br/>
+    flex-shrink:
+0;<br/>
+}<br/>
+<br/>
+.play-btn {<br/>
+    width: 75px; height: 75px;<br/>
+
+   border-radius: 50%;<br/>
+    border: none;<br/>
+    background:
+var(--gradient-main);<br/>
+    color: white;<br/>
+    font-size:
+1.6rem;<br/>
+    cursor: pointer;<br/>
+    transition: all 0.3s;<br/>
+
+   box-shadow: 0 5px 30px rgba(123, 47, 190, 0.5);<br/>
+    display:
+flex; align-items: center; justify-content: center;<br/>
+   
+position: relative;<br/>
+}<br/>
+<br/>
+.play-btn::before {<br/>
+   
+content: '';<br/>
+    position: absolute;<br/>
+    width: 100%;
+height: 100%;<br/>
+    border-radius: 50%;<br/>
+    border: 2px solid
+rgba(123, 47, 190, 0.5);<br/>
+    animation: play-ring 2s ease-in-out
+infinite;<br/>
+    opacity: 0;<br/>
+}<br/>
+<br/>
+.play-btn.active::before
+{ opacity: 1; }<br/>
+<br/>
+@keyframes play-ring {<br/>
+    0% {
+transform: scale(1); opacity: 0.5; }<br/>
+    100% { transform:
+scale(1.5); opacity: 0; }<br/>
+}<br/>
+<br/>
+.play-btn:hover {<br/>
+  
+ transform: scale(1.1);<br/>
+    box-shadow: 0 10px 50px rgba(123,
+47, 190, 0.7);<br/>
+}<br/>
+<br/>
+.volume-area {<br/>
+    display:
+flex;<br/>
+    align-items: center;<br/>
+    gap:
+10px;<br/>
+}<br/>
+<br/>
+.volume-area i { color: var(--celestial-2);
+cursor: pointer; font-size: 1.1rem; }<br/>
+<br/>
+.volume-slider {<br/>
+
+   -webkit-appearance: none;<br/>
+    width: 120px; height: 5px;<br/>
+
+   border-radius: 3px;<br/>
+    background: rgba(255, 255, 255,
+0.1);<br/>
+    outline: none;<br/>
+}<br/>
+<br/>
+.volume-slider::-webkit-slider-thumb
+{<br/>
+    -webkit-appearance: none;<br/>
+    width: 16px; height:
+16px;<br/>
+    border-radius: 50%;<br/>
+    background:
+var(--celestial-2);<br/>
+    cursor: pointer;<br/>
+    box-shadow: 0
+0 10px rgba(59, 130, 246, 0.5);<br/>
+}<br/>
+<br/>
+.vol-value {<br/>
+ 
+  font-size: 0.75rem;<br/>
+    color: var(--text-secondary);<br/>
+   
+min-width: 30px;<br/>
+}<br/>
+<br/>
+/* EQUALIZER 3D */<br/>
+.equalizer-3d
+{<br/>
+    display: flex;<br/>
+    align-items: flex-end;<br/>
+   
+gap: 3px;<br/>
+    height: 50px;<br/>
+    position: absolute;<br/>
+  
+ right: 40px; bottom: 40px;<br/>
+    opacity: 0.4;<br/>
+   
+transition: opacity 0.3s;<br/>
+    transform: perspective(300px)
+rotateX(10deg);<br/>
+}<br/>
+<br/>
+.equalizer-3d.active { opacity: 1;
+}<br/>
+<br/>
+.eq-bar {<br/>
+    width: 4px;<br/>
+    border-radius:
+2px;<br/>
+    background: var(--gradient-main);<br/>
+    animation:
+eq-dance 0.8s ease-in-out infinite paused;<br/>
+}<br/>
+<br/>
+.equalizer-3d.active
+.eq-bar { animation-play-state: running; }<br/>
+<br/>
+@keyframes
+eq-dance {<br/>
+    0%, 100% { height: 5px; }<br/>
+    25% { height:
+35px; }<br/>
+    50% { height: 15px; }<br/>
+    75% { height: 28px;
+}<br/>
+}<br/>
+<br/>
+/* ===== SECTIONS GLOBAL ===== */<br/>
+.section
+{<br/>
+    padding: 100px 0;<br/>
+    position: relative;<br/>
+   
+z-index: 1;<br/>
+}<br/>
+<br/>
+.section-header {<br/>
+    text-align:
+center;<br/>
+    margin-bottom: 60px;<br/>
+}<br/>
+<br/>
+.section-badge
+{<br/>
+    display: inline-block;<br/>
+    padding: 6px 20px;<br/>
+  
+ border-radius: 50px;<br/>
+    background: rgba(123, 47, 190, 0.1);<br/>
+
+   border: 1px solid rgba(123, 47, 190, 0.3);<br/>
+    color:
+var(--celestial-4);<br/>
+    font-size: 0.75rem;<br/>
+   
+font-weight: 600;<br/>
+    letter-spacing: 3px;<br/>
+   
+text-transform: uppercase;<br/>
+    margin-bottom:
+15px;<br/>
+}<br/>
+<br/>
+.section-title {<br/>
+    font-family:
+'Orbitron', sans-serif;<br/>
+    font-size: 2.5rem;<br/>
+   
+font-weight: 800;<br/>
+    margin-bottom: 10px;<br/>
+    background:
+var(--gradient-main);<br/>
+    -webkit-background-clip: text;<br/>
+  
+ -webkit-text-fill-color: transparent;<br/>
+    background-clip:
+text;<br/>
+}<br/>
+<br/>
+.section-subtitle {<br/>
+    color:
+var(--text-secondary);<br/>
+    font-size: 1rem;<br/>
+    max-width:
+500px;<br/>
+    margin: 0 auto;<br/>
+}<br/>
+<br/>
+/* ===== CARDS 3D
+===== */<br/>
+.card-3d {<br/>
+    background: linear-gradient(145deg,
+rgba(15, 15, 35, 0.8), rgba(10, 10, 25, 0.9));<br/>
+    border: 1px
+solid var(--glass-border);<br/>
+    border-radius: 24px;<br/>
+   
+padding: 30px;<br/>
+    transition: all 0.4s ease;<br/>
+    position:
+relative;<br/>
+    overflow: hidden;<br/>
+    transform:
+perspective(800px) rotateX(2deg) rotateY(0deg);<br/>
+}<br/>
+<br/>
+.card-3d:hover
+{<br/>
+    transform: perspective(800px) rotateX(0deg) rotateY(-2deg)
+translateY(-10px);<br/>
+    border-color: var(--celestial-1);<br/>
+  
+ box-shadow: var(--shadow-glow);<br/>
+}<br/>
+<br/>
+.card-3d::before
+{<br/>
+    content: '';<br/>
+    position: absolute;<br/>
+    top: 0;
+left: 0; right: 0;<br/>
+    height: 2px;<br/>
+    background:
+var(--gradient-main);<br/>
+    opacity: 0;<br/>
+    transition:
+opacity 0.3s;<br/>
+}<br/>
+<br/>
+.card-3d:hover::before { opacity: 1;
+}<br/>
+<br/>
+/* ===== PROGRAMAÇÃO ===== */<br/>
+.programacao-section
+{ background: transparent; }<br/>
+<br/>
+.programacao-grid {<br/>
+   
+display: grid;<br/>
+    grid-template-columns: repeat(auto-fill,
+minmax(350px, 1fr));<br/>
+    gap: 20px;<br/>
+}<br/>
+<br/>
+.programa-time
+{<br/>
+    font-family: 'Orbitron', sans-serif;<br/>
+    font-size:
+0.85rem;<br/>
+    font-weight: 700;<br/>
+    padding: 6px 16px;<br/>
+
+   border-radius: 20px;<br/>
+    background: var(--gradient-main);<br/>
+
+   display: inline-block;<br/>
+    margin-bottom:
+15px;<br/>
+}<br/>
+<br/>
+.programa-name {<br/>
+    font-family:
+'Montserrat', sans-serif;<br/>
+    font-size: 1.3rem;<br/>
+   
+font-weight: 700;<br/>
+    color: white;<br/>
+    margin-bottom:
+8px;<br/>
+}<br/>
+<br/>
+.programa-desc {<br/>
+    color:
+var(--text-secondary);<br/>
+    font-size: 0.9rem;<br/>
+   
+margin-bottom: 12px;<br/>
+    line-height: 1.6;<br/>
+}<br/>
+<br/>
+.programa-host
+{<br/>
+    display: flex;<br/>
+    align-items: center;<br/>
+    gap:
+8px;<br/>
+    color: var(--neon-blue);<br/>
+    font-size: 0.85rem;<br/>
+
+   font-weight: 600;<br/>
+}<br/>
+<br/>
+.programa-live {<br/>
+   
+position: absolute;<br/>
+    top: 15px; right: 15px;<br/>
+   
+padding: 4px 12px;<br/>
+    border-radius: 20px;<br/>
+    background:
+rgba(255, 0, 0, 0.15);<br/>
+    border: 1px solid rgba(255, 0, 0,
+0.3);<br/>
+    color: #ff4444;<br/>
+    font-size: 0.65rem;<br/>
+   
+font-weight: 700;<br/>
+    letter-spacing: 1px;<br/>
+    animation:
+blink 2s infinite;<br/>
+}<br/>
+<br/>
+/* ===== LOCUTORES =====
+*/<br/>
+.locutores-grid {<br/>
+    display: grid;<br/>
+   
+grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));<br/>
+  
+ gap: 25px;<br/>
+}<br/>
+<br/>
+.locutor-card {<br/>
+    text-align:
+center;<br/>
+    padding: 40px 20px;<br/>
+}<br/>
+<br/>
+.locutor-avatar
+{<br/>
+    width: 100px; height: 100px;<br/>
+    border-radius: 50%;<br/>
+
+   background: var(--gradient-main);<br/>
+    display: flex;
+align-items: center; justify-content: center;<br/>
+    margin: 0 auto
+20px;<br/>
+    font-size: 2.5rem;<br/>
+    box-shadow: 0 10px 30px
+rgba(123, 47, 190, 0.3);<br/>
+    position: relative;<br/>
+   
+transform: perspective(500px)
+rotateX(5deg);<br/>
+}<br/>
+<br/>
+.locutor-avatar::after {<br/>
+   
+content: '';<br/>
+    position: absolute;<br/>
+    width: 110%;
+height: 110%;<br/>
+    border-radius: 50%;<br/>
+    border: 2px solid
+rgba(123, 47, 190, 0.3);<br/>
+    animation: glow-pulse 3s
+ease-in-out infinite;<br/>
+}<br/>
+<br/>
+.locutor-name {<br/>
+   
+font-family: 'Montserrat', sans-serif;<br/>
+    font-weight: 700;<br/>
+
+   color: white;<br/>
+    font-size: 1.1rem;<br/>
+    margin-bottom:
+5px;<br/>
+}<br/>
+<br/>
+.locutor-role {<br/>
+    color:
+var(--text-secondary);<br/>
+    font-size: 0.8rem;<br/>
+   
+margin-bottom: 15px;<br/>
+}<br/>
+<br/>
+.locutor-social {<br/>
+   
+display: flex;<br/>
+    justify-content: center;<br/>
+    gap:
+8px;<br/>
+}<br/>
+<br/>
+.locutor-social a {<br/>
+    width: 35px;
+height: 35px;<br/>
+    border-radius: 50%;<br/>
+    background:
+rgba(255, 255, 255, 0.05);<br/>
+    border: 1px solid
+var(--glass-border);<br/>
+    display: flex; align-items: center;
+justify-content: center;<br/>
+    font-size: 0.85rem;<br/>
+   
+transition: all 0.3s;<br/>
+}<br/>
+<br/>
+.locutor-social a:hover {<br/>
+
+   background: var(--celestial-1);<br/>
+    border-color:
+var(--celestial-1);<br/>
+    transform: translateY(-3px);<br/>
+}<br/>
+<br/>
+/*
+===== PEDIDOS ===== */<br/>
+.pedido-grid {<br/>
+    display: grid;<br/>
+
+   grid-template-columns: 1fr 1fr;<br/>
+    gap: 30px;<br/>
+}<br/>
+<br/>
+.form-group
+{ margin-bottom: 15px; }<br/>
+<br/>
+.form-group label {<br/>
+   
+display: block;<br/>
+    font-size: 0.8rem;<br/>
+    color:
+var(--text-secondary);<br/>
+    margin-bottom: 8px;<br/>
+   
+font-weight: 500;<br/>
+}<br/>
+<br/>
+.form-group label i { color:
+var(--celestial-2); margin-right: 5px; }<br/>
+<br/>
+.form-input {<br/>
+
+   width: 100%;<br/>
+    padding: 14px 18px;<br/>
+    border: 1px
+solid var(--glass-border);<br/>
+    border-radius: 14px;<br/>
+   
+background: rgba(255, 255, 255, 0.03);<br/>
+    color: white;<br/>
+  
+ font-family: 'Poppins', sans-serif;<br/>
+    font-size: 0.9rem;<br/>
+
+   outline: none;<br/>
+    transition: border-color 0.3s, box-shadow
+0.3s;<br/>
+}<br/>
+<br/>
+.form-input:focus {<br/>
+    border-color:
+var(--celestial-1);<br/>
+    box-shadow: 0 0 20px rgba(123, 47, 190,
+0.15);<br/>
+}<br/>
+<br/>
+.form-input::placeholder { color: rgba(255,
+255, 255, 0.2); }<br/>
+<br/>
+textarea.form-input { resize: vertical;
+min-height: 80px; }<br/>
+<br/>
+.form-row {<br/>
+    display: grid;<br/>
+
+   grid-template-columns: 1fr 1fr;<br/>
+    gap: 15px;<br/>
+}<br/>
+<br/>
+.submit-btn
+{<br/>
+    width: 100%;<br/>
+    padding: 16px;<br/>
+    border:
+none;<br/>
+    border-radius: 14px;<br/>
+    background:
+var(--gradient-main);<br/>
+    color: white;<br/>
+    font-family:
+'Poppins', sans-serif;<br/>
+    font-size: 1rem;<br/>
+   
+font-weight: 600;<br/>
+    cursor: pointer;<br/>
+    transition: all
+0.3s;<br/>
+    box-shadow: 0 5px 25px rgba(123, 47, 190, 0.3);<br/>
+ 
+  text-transform: uppercase;<br/>
+    letter-spacing:
+1px;<br/>
+}<br/>
+<br/>
+.submit-btn:hover {<br/>
+    transform:
+translateY(-2px);<br/>
+    box-shadow: 0 10px 40px rgba(123, 47, 190,
+0.5);<br/>
+}<br/>
+<br/>
+.pedidos-lista { max-height: 450px;
+overflow-y: auto; }<br/>
+<br/>
+.pedido-item {<br/>
+    padding:
+15px;<br/>
+    border-bottom: 1px solid var(--glass-border);<br/>
+   
+transition: background 0.3s;<br/>
+}<br/>
+<br/>
+.pedido-item:hover {
+background: rgba(255, 255, 255, 0.02); }<br/>
+<br/>
+.pedido-item
+strong { color: var(--neon-blue); font-size: 0.9rem; }<br/>
+.pedido-item
+p { color: white; margin: 5px 0; font-size: 0.9rem; }<br/>
+.pedido-item
+small { color: var(--text-secondary); font-style: italic; font-size:
+0.8rem; }<br/>
+<br/>
+/* ===== TOP MÚSICAS ===== */<br/>
+.top-list {
+max-width: 750px; margin: 0 auto; }<br/>
+<br/>
+.top-item {<br/>
+   
+display: flex;<br/>
+    align-items: center;<br/>
+    gap: 20px;<br/>
+
+   padding: 18px 25px;<br/>
+    margin-bottom: 10px;<br/>
+   
+border-radius: 16px;<br/>
+    background: var(--glass);<br/>
+   
+border: 1px solid var(--glass-border);<br/>
+    transition: all
+0.3s;<br/>
+    transform: perspective(600px)
+rotateX(1deg);<br/>
+}<br/>
+<br/>
+.top-item:hover {<br/>
+   
+transform: perspective(600px) rotateX(0deg) translateX(15px);<br/>
+  
+ border-color: var(--celestial-1);<br/>
+    box-shadow:
+var(--shadow-glow);<br/>
+}<br/>
+<br/>
+.top-rank {<br/>
+    width:
+45px; height: 45px;<br/>
+    border-radius: 12px;<br/>
+    display:
+flex; align-items: center; justify-content: center;<br/>
+   
+font-family: 'Orbitron', sans-serif;<br/>
+    font-weight: 900;<br/>
+
+   font-size: 1.1rem;<br/>
+    color: white;<br/>
+    flex-shrink:
+0;<br/>
+}<br/>
+<br/>
+.top-item:nth-child(1) .top-rank { background:
+linear-gradient(135deg, #FFD700, #FF8C00); }<br/>
+.top-item:nth-child(2)
+.top-rank { background: linear-gradient(135deg, #C0C0C0, #888);
+}<br/>
+.top-item:nth-child(3) .top-rank { background:
+linear-gradient(135deg, #CD7F32, #8B4513); }<br/>
+.top-item:nth-child(n+4)
+.top-rank { background: var(--gradient-main); }<br/>
+<br/>
+.top-info
+{ flex: 1; }<br/>
+.top-info strong { display: block; color: white;
+font-size: 1rem; }<br/>
+.top-info span { color:
+var(--text-secondary); font-size: 0.85rem; }<br/>
+<br/>
+.top-bar {<br/>
+
+   width: 150px; height: 5px;<br/>
+    background: rgba(255, 255,
+255, 0.05);<br/>
+    border-radius: 3px;<br/>
+    overflow:
+hidden;<br/>
+}<br/>
+<br/>
+.top-fill {<br/>
+    height: 100%;<br/>
+   
+background: var(--gradient-main);<br/>
+    border-radius: 3px;<br/>
+}<br/>
+<br/>
+/*
+===== STATS ===== */<br/>
+.stats-grid {<br/>
+    display: grid;<br/>
+
+   grid-template-columns: repeat(4, 1fr);<br/>
+    gap:
+25px;<br/>
+}<br/>
+<br/>
+.stat-card {<br/>
+    text-align: center;<br/>
+
+   padding: 40px 20px;<br/>
+}<br/>
+<br/>
+.stat-icon {<br/>
+    width:
+70px; height: 70px;<br/>
+    border-radius: 20px;<br/>
+   
+background: var(--gradient-main);<br/>
+    display: flex;
+align-items: center; justify-content: center;<br/>
+    margin: 0 auto
+20px;<br/>
+    font-size: 1.8rem;<br/>
+    box-shadow: 0 10px 30px
+rgba(123, 47, 190, 0.3);<br/>
+    transform: perspective(400px)
+rotateX(5deg);<br/>
+}<br/>
+<br/>
+.stat-number {<br/>
+    font-family:
+'Orbitron', sans-serif;<br/>
+    font-size: 2.2rem;<br/>
+   
+font-weight: 800;<br/>
+    background: var(--gradient-main);<br/>
+   
+-webkit-background-clip: text;<br/>
+    -webkit-text-fill-color:
+transparent;<br/>
+    background-clip: text;<br/>
+    margin-bottom:
+5px;<br/>
+}<br/>
+<br/>
+.stat-label {<br/>
+    color:
+var(--text-secondary);<br/>
+    font-size: 0.85rem;<br/>
+}<br/>
+<br/>
+/*
+===== CONTATO ===== */<br/>
+.contato-grid {<br/>
+    display: grid;<br/>
+
+   grid-template-columns: 1fr 1fr;<br/>
+    gap:
+40px;<br/>
+}<br/>
+<br/>
+.contato-item {<br/>
+    display: flex;<br/>
+
+   align-items: center;<br/>
+    gap: 15px;<br/>
+    margin-bottom:
+25px;<br/>
+}<br/>
+<br/>
+.contato-icon {<br/>
+    width: 50px; height:
+50px;<br/>
+    border-radius: 15px;<br/>
+    background:
+var(--gradient-main);<br/>
+    display: flex; align-items: center;
+justify-content: center;<br/>
+    font-size: 1.3rem;<br/>
+   
+flex-shrink: 0;<br/>
+}<br/>
+<br/>
+.contato-item h4 { color: white;
+font-size: 0.95rem; margin-bottom: 3px; }<br/>
+.contato-item p {
+color: var(--text-secondary); font-size: 0.85rem; }<br/>
+<br/>
+.social-grid
+{<br/>
+    display: flex;<br/>
+    gap: 12px;<br/>
+    margin-top:
+25px;<br/>
+    flex-wrap: wrap;<br/>
+}<br/>
+<br/>
+.social-link {<br/>
+
+   width: 50px; height: 50px;<br/>
+    border-radius: 15px;<br/>
+   
+display: flex; align-items: center; justify-content: center;<br/>
+   
+font-size: 1.3rem;<br/>
+    color: white;<br/>
+    transition: all
+0.3s;<br/>
+    transform: perspective(400px)
+rotateX(5deg);<br/>
+}<br/>
+<br/>
+.social-link:hover {<br/>
+   
+transform: perspective(400px) rotateX(0deg)
+translateY(-5px);<br/>
+}<br/>
+<br/>
+.social-link.fb { background:
+#1877F2; }<br/>
+.social-link.ig { background: linear-gradient(45deg,
+#f09433, #e6683c, #dc2743, #cc2366, #bc1888); }<br/>
+.social-link.tw
+{ background: #000; border: 1px solid rgba(255,255,255,0.2);
+}<br/>
+.social-link.yt { background: #FF0000; }<br/>
+.social-link.tt
+{ background: #000; border: 1px solid rgba(255,255,255,0.2);
+}<br/>
+.social-link.wa { background: #25D366; }<br/>
+<br/>
+/* =====
+CHAT ===== */<br/>
+.chat-widget {<br/>
+    position: fixed;<br/>
+   
+bottom: 80px; right: 20px;<br/>
+    width: 360px;<br/>
+    z-index:
+999;<br/>
+    border-radius: 20px;<br/>
+    overflow: hidden;<br/>
+  
+ box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);<br/>
+    border: 1px
+solid var(--glass-border);<br/>
+}<br/>
+<br/>
+.chat-head {<br/>
+   
+background: var(--gradient-main);<br/>
+    padding: 15px 20px;<br/>
+ 
+  display: flex; align-items: center; gap: 10px;<br/>
+    cursor:
+pointer;<br/>
+    font-weight: 600;<br/>
+}<br/>
+<br/>
+.chat-head
+.chat-status { margin-left: auto; font-size: 0.7rem; display: flex;
+align-items: center; gap: 5px; }<br/>
+<br/>
+.chat-content {<br/>
+   
+background: rgba(5, 0, 15, 0.98);<br/>
+    max-height: 0;<br/>
+   
+overflow: hidden;<br/>
+    transition: max-height 0.4s
+ease;<br/>
+}<br/>
+<br/>
+.chat-content.open { max-height: 400px;
+}<br/>
+<br/>
+.chat-msgs {<br/>
+    height: 250px;<br/>
+   
+overflow-y: auto;<br/>
+    padding: 15px;<br/>
+}<br/>
+<br/>
+.chat-msg-bubble
+{<br/>
+    margin-bottom: 12px;<br/>
+    padding: 10px 15px;<br/>
+   
+border-radius: 12px;<br/>
+    background: rgba(255, 255, 255, 0.03);<br/>
+
+   font-size: 0.85rem;<br/>
+}<br/>
+<br/>
+.chat-msg-bubble .sender {<br/>
+
+   color: var(--neon-blue);<br/>
+    font-weight: 600;<br/>
+   
+font-size: 0.75rem;<br/>
+    display: block;<br/>
+    margin-bottom:
+3px;<br/>
+}<br/>
+<br/>
+.chat-msg-bubble.sys {<br/>
+    background:
+rgba(123, 47, 190, 0.1);<br/>
+    text-align: center;<br/>
+    color:
+var(--celestial-4);<br/>
+    font-size: 0.8rem;<br/>
+}<br/>
+<br/>
+.chat-inputs
+{<br/>
+    padding: 10px 15px;<br/>
+    border-top: 1px solid
+var(--glass-border);<br/>
+}<br/>
+<br/>
+.chat-inputs input {<br/>
+   
+width: 100%;<br/>
+    padding: 10px;<br/>
+    border: 1px solid
+var(--glass-border);<br/>
+    border-radius: 10px;<br/>
+   
+background: rgba(255, 255, 255, 0.03);<br/>
+    color: white;<br/>
+  
+ font-family: 'Poppins', sans-serif;<br/>
+    font-size: 0.8rem;<br/>
+
+   outline: none;<br/>
+    margin-bottom: 8px;<br/>
+}<br/>
+<br/>
+.chat-send-row
+{<br/>
+    display: flex;<br/>
+    gap: 8px;<br/>
+}<br/>
+<br/>
+.chat-send-row
+input { flex: 1; margin-bottom: 0; }<br/>
+<br/>
+.chat-send-btn {<br/>
+
+   width: 42px; height: 42px;<br/>
+    border: none;<br/>
+   
+border-radius: 10px;<br/>
+    background: var(--gradient-main);<br/>
+
+   color: white;<br/>
+    cursor: pointer;<br/>
+    transition:
+transform 0.2s;<br/>
+    display: flex; align-items: center;
+justify-content: center;<br/>
+}<br/>
+<br/>
+.chat-send-btn:hover {
+transform: scale(1.05); }<br/>
+<br/>
+/* ===== FOOTER ===== */<br/>
+.footer
+{<br/>
+    position: relative;<br/>
+    z-index: 1;<br/>
+   
+border-top: 1px solid var(--glass-border);<br/>
+    padding: 60px 0
+20px;<br/>
+    background: rgba(3, 0, 15, 0.8);<br/>
+}<br/>
+<br/>
+.footer-grid
+{<br/>
+    display: grid;<br/>
+    grid-template-columns: 2fr 1fr 1fr
+1fr;<br/>
+    gap: 40px;<br/>
+    margin-bottom: 40px;<br/>
+}<br/>
+<br/>
+.footer-col
+h4 {<br/>
+    font-family: 'Montserrat', sans-serif;<br/>
+    color:
+white;<br/>
+    margin-bottom: 20px;<br/>
+    font-size:
+1rem;<br/>
+}<br/>
+<br/>
+.footer-col p { color: var(--text-secondary);
+line-height: 1.8; font-size: 0.9rem; }<br/>
+<br/>
+.footer-col a {<br/>
+
+   display: block;<br/>
+    color: var(--text-secondary);<br/>
+   
+margin-bottom: 10px;<br/>
+    font-size: 0.9rem;<br/>
+    transition:
+color 0.3s;<br/>
+}<br/>
+<br/>
+.footer-col a:hover { color:
+var(--celestial-2); }<br/>
+<br/>
+.footer-bottom {<br/>
+   
+text-align: center;<br/>
+    padding-top: 20px;<br/>
+    border-top:
+1px solid var(--glass-border);<br/>
+    color: rgba(255, 255, 255,
+0.3);<br/>
+    font-size: 0.8rem;<br/>
+}<br/>
+<br/>
+/* ===== MINI
+PLAYER ===== */<br/>
+.mini-player {<br/>
+    position: fixed;<br/>
+  
+ bottom: 0; left: 0; right: 0;<br/>
+    background: rgba(5, 0, 15,
+0.98);<br/>
+    backdrop-filter: blur(30px);<br/>
+    border-top: 1px
+solid var(--glass-border);<br/>
+    padding: 10px 20px;<br/>
+   
+display: flex; align-items: center; justify-content: space-between;<br/>
+
+   z-index: 1001;<br/>
+}<br/>
+<br/>
+.mini-info {<br/>
+    display:
+flex; align-items: center; gap: 10px;<br/>
+    font-size:
+0.85rem;<br/>
+}<br/>
+<br/>
+.mini-btn {<br/>
+    width: 40px; height:
+40px;<br/>
+    border-radius: 50%;<br/>
+    border: none;<br/>
+   
+background: var(--gradient-main);<br/>
+    color: white;<br/>
+   
+font-size: 1rem;<br/>
+    cursor: pointer;<br/>
+    display: flex;
+align-items: center; justify-content: center;<br/>
+}<br/>
+<br/>
+/*
+===== RESPONSIVE ===== */<br/>
+@media (max-width: 1024px) {<br/>
+   
+.stats-grid { grid-template-columns: repeat(2, 1fr); }<br/>
+   
+.footer-grid { grid-template-columns: 1fr 1fr; }<br/>
+   
+.hero-3d-orb { display: none; }<br/>
+}<br/>
+<br/>
+@media (max-width:
+768px) {<br/>
+    .nav { <br/>
+        display: none;<br/>
+       
+position: absolute;<br/>
+        top: 80px; left: 0; right: 0;<br/>
+ 
+      background: rgba(5, 0, 15, 0.98);<br/>
+        flex-direction:
+column;<br/>
+        padding: 20px;<br/>
+        gap: 5px;<br/>
+     
+  border-bottom: 1px solid var(--glass-border);<br/>
+    }<br/>
+   
+.nav.active { display: flex; }<br/>
+    .menu-toggle { display:
+block; }<br/>
+    .hero-title { font-size: 2.5rem; }<br/>
+   
+.hero-title .gold-text { font-size: 1.2rem; }<br/>
+    .player-layout
+{ flex-direction: column; text-align: center; }<br/>
+   
+.player-controls { justify-content: center; flex-wrap: wrap; }<br/>
+ 
+  .equalizer-3d { display: none; }<br/>
+    .programacao-grid {
+grid-template-columns: 1fr; }<br/>
+    .locutores-grid {
+grid-template-columns: repeat(2, 1fr); }<br/>
+    .pedido-grid,
+.contato-grid { grid-template-columns: 1fr; }<br/>
+    .form-row {
+grid-template-columns: 1fr; }<br/>
+    .stats-grid {
+grid-template-columns: repeat(2, 1fr); }<br/>
+    .chat-widget {
+width: calc(100% - 40px); right: 20px; }<br/>
+    .hero-stats { gap:
+15px; }<br/>
+    .hero-stat { min-width: 120px; padding: 15px 20px;
+}<br/>
+    .footer-grid { grid-template-columns: 1fr; }<br/>
+   
+.top-bar { display: none; }<br/>
+}<br/>
+<br/>
+@media (max-width:
+480px) {<br/>
+    .hero-title { font-size: 2rem; }<br/>
+   
+.section-title { font-size: 1.8rem; }<br/>
+    .player-card {
+padding: 25px 20px; }<br/>
+    .album-art-3d { width: 100px; height:
+100px; font-size: 2.5rem; }<br/>
+    .track-title { font-size:
+1.3rem; }<br/>
+    .stats-grid { grid-template-columns: 1fr 1fr; }<br/>
+
+   .locutores-grid { grid-template-columns: 1fr; }<br/>
+}<br/>
+   
+&lt;/style&gt;<br/>
+&lt;/head&gt;<br/>
+&lt;body&gt;<br/>
+<br/>
+&lt;!--
+BACKGROUND EFFECTS --&gt;<br/>
+&lt;div class=&quot;stars-bg&quot;
+id=&quot;starsBg&quot;&gt;&lt;/div&gt;<br/>
+&lt;div class=&quot;nebula
+nebula-1&quot;&gt;&lt;/div&gt;<br/>
+&lt;div class=&quot;nebula
+nebula-2&quot;&gt;&lt;/div&gt;<br/>
+&lt;div class=&quot;nebula
+nebula-3&quot;&gt;&lt;/div&gt;<br/>
+<br/>
+&lt;!-- HEADER --&gt;<br/>
+&lt;header
+class=&quot;header&quot; id=&quot;header&quot;&gt;<br/>
+    &lt;div
+class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;logo-area&quot;&gt;<br/>
+            &lt;div
+class=&quot;logo-icon&quot;&gt;✨&lt;/div&gt;<br/>
+            &lt;div
+class=&quot;logo-text&quot;&gt;<br/>
+               
+&lt;h1&gt;CELESTIAL&lt;/h1&gt;<br/>
+                &lt;span&gt;RADIO
+TV WEB&lt;/span&gt;<br/>
+            &lt;/div&gt;<br/>
+       
+&lt;/div&gt;<br/>
+        &lt;nav class=&quot;nav&quot; id=&quot;nav&quot;&gt;<br/>
+
+           &lt;a href=&quot;#home&quot; class=&quot;active&quot;&gt;Início&lt;/a&gt;<br/>
+
+           &lt;a href=&quot;#player&quot;&gt;Player&lt;/a&gt;<br/>
+  
+         &lt;a href=&quot;#programacao&quot;&gt;Programação&lt;/a&gt;<br/>
+
+           &lt;a href=&quot;#locutores&quot;&gt;Locutores&lt;/a&gt;<br/>
+
+           &lt;a href=&quot;#top&quot;&gt;Top 10&lt;/a&gt;<br/>
+     
+      &lt;a href=&quot;#pedidos&quot;&gt;Pedidos&lt;/a&gt;<br/>
+     
+      &lt;a href=&quot;#contato&quot;&gt;Contato&lt;/a&gt;<br/>
+     
+  &lt;/nav&gt;<br/>
+        &lt;button class=&quot;menu-toggle&quot;
+id=&quot;menuToggle&quot;&gt;<br/>
+            &lt;i class=&quot;fas
+fa-bars&quot;&gt;&lt;/i&gt;<br/>
+        &lt;/button&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/header&gt;<br/>
+<br/>
+&lt;!-- HERO
+--&gt;<br/>
+&lt;section class=&quot;hero&quot; id=&quot;home&quot;&gt;<br/>
+
+   &lt;div class=&quot;hero-content&quot;&gt;<br/>
+        &lt;div
+class=&quot;hero-badge&quot;&gt;<br/>
+            &lt;i class=&quot;fas
+fa-satellite-dish&quot;&gt;&lt;/i&gt;<br/>
+            TRANSMITINDO
+AO VIVO 24H<br/>
+        &lt;/div&gt;<br/>
+        &lt;h2
+class=&quot;hero-title&quot;&gt;<br/>
+            &lt;span
+class=&quot;gradient-text&quot;&gt;CELESTIAL&lt;/span&gt;<br/>
+      
+     &lt;span class=&quot;gold-text&quot;&gt;RADIO TV WEB&lt;/span&gt;<br/>
+
+       &lt;/h2&gt;<br/>
+        &lt;p class=&quot;hero-subtitle&quot;&gt;<br/>
+
+           🌟 A Rádio do C��u na Terra! Conectando corações
+através da música, <br/>
+            24 horas por dia, 7 dias por
+semana. Os maiores sucessos de todas as décadas!<br/>
+        &lt;/p&gt;<br/>
+
+       &lt;div class=&quot;hero-stats&quot;&gt;<br/>
+            &lt;div
+class=&quot;hero-stat&quot;&gt;<br/>
+                &lt;div
+class=&quot;stat-number&quot; id=&quot;heroOuvintes&quot;&gt;2.847&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;stat-label&quot;&gt;Ouvintes
+Online&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;hero-stat&quot;&gt;<br/>
+                &lt;div
+class=&quot;stat-number&quot;&gt;1.000+&lt;/div&gt;<br/>
+            
+   &lt;div class=&quot;stat-label&quot;&gt;Músicas no Acervo&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;hero-stat&quot;&gt;<br/>
+
+               &lt;div class=&quot;stat-number&quot;&gt;24/7&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;stat-label&quot;&gt;No Ar&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;hero-stat&quot;&gt;<br/>
+
+               &lt;div class=&quot;stat-number&quot;&gt;50K+&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;stat-label&quot;&gt;Seguidores&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+        &lt;div
+class=&quot;hero-buttons&quot;&gt;<br/>
+            &lt;button
+class=&quot;btn-primary&quot; onclick=&quot;togglePlay()&quot;&gt;<br/>
+
+               &lt;i class=&quot;fas fa-play&quot;&gt;&lt;/i&gt;
+OUVIR AGORA<br/>
+            &lt;/button&gt;<br/>
+            &lt;a
+href=&quot;#programacao&quot; class=&quot;btn-secondary&quot;&gt;<br/>
+
+               &lt;i class=&quot;fas fa-calendar&quot;&gt;&lt;/i&gt;
+PROGRAMAÇÃO<br/>
+            &lt;/a&gt;<br/>
+        &lt;/div&gt;<br/>
+
+   &lt;/div&gt;<br/>
+    &lt;div class=&quot;hero-3d-orb&quot;&gt;<br/>
+
+       &lt;div class=&quot;orb-sphere&quot;&gt;&lt;/div&gt;<br/>
+    
+   &lt;div class=&quot;orb-ring&quot;&gt;&lt;/div&gt;<br/>
+       
+&lt;div class=&quot;orb-ring orb-ring-2&quot;&gt;&lt;/div&gt;<br/>
+  
+ &lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- PLAYER
+--&gt;<br/>
+&lt;section class=&quot;player-section&quot;
+id=&quot;player&quot;&gt;<br/>
+    &lt;div class=&quot;container&quot;&gt;<br/>
+
+       &lt;div class=&quot;player-card&quot;&gt;<br/>
+           
+&lt;div class=&quot;player-layout&quot;&gt;<br/>
+                &lt;div
+class=&quot;album-art-3d&quot; id=&quot;albumArt&quot;&gt;<br/>
+     
+              ✨<br/>
+                    &lt;div
+class=&quot;glow-ring&quot;&gt;&lt;/div&gt;<br/>
+               
+&lt;/div&gt;<br/>
+                &lt;div class=&quot;track-details&quot;&gt;<br/>
+
+                   &lt;div class=&quot;live-indicator&quot;&gt;<br/>
+
+                       &lt;span class=&quot;live-dot&quot;&gt;&lt;/span&gt;
+AO VIVO<br/>
+                    &lt;/div&gt;<br/>
+                  
+ &lt;div class=&quot;track-title&quot; id=&quot;trackTitle&quot;&gt;Celestial
+Radio TV Web&lt;/div&gt;<br/>
+                    &lt;div
+class=&quot;track-artist&quot; id=&quot;trackArtist&quot;&gt;Conectando
+corações...&lt;/div&gt;<br/>
+                    &lt;div
+class=&quot;track-program&quot; id=&quot;trackProgram&quot;&gt;🌟
+Programa Principal&lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+
+               &lt;div class=&quot;player-controls&quot;&gt;<br/>
+   
+                &lt;button class=&quot;play-btn&quot; id=&quot;playBtn&quot;
+onclick=&quot;togglePlay()&quot;&gt;<br/>
+                        &lt;i
+class=&quot;fas fa-play&quot; id=&quot;playIcon&quot;&gt;&lt;/i&gt;<br/>
+
+                   &lt;/button&gt;<br/>
+                    &lt;div
+class=&quot;volume-area&quot;&gt;<br/>
+                        &lt;i
+class=&quot;fas fa-volume-up&quot; id=&quot;volIcon&quot;
+onclick=&quot;toggleMute()&quot;&gt;&lt;/i&gt;<br/>
+                 
+      &lt;input type=&quot;range&quot; class=&quot;volume-slider&quot;
+id=&quot;volSlider&quot; min=&quot;0&quot; max=&quot;100&quot;
+value=&quot;80&quot;&gt;<br/>
+                        &lt;span
+class=&quot;vol-value&quot; id=&quot;volValue&quot;&gt;80%&lt;/span&gt;<br/>
+
+                   &lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;equalizer-3d&quot;
+id=&quot;equalizer&quot;&gt;<br/>
+                &lt;div
+class=&quot;eq-bar&quot; style=&quot;animation-delay:0s&quot;&gt;&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.1s&quot;&gt;&lt;/div&gt;<br/>
+         
+      &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.2s&quot;&gt;&lt;/div&gt;<br/>
+         
+      &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.15s&quot;&gt;&lt;/div&gt;<br/>
+        
+       &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.3s&quot;&gt;&lt;/div&gt;<br/>
+         
+      &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.05s&quot;&gt;&lt;/div&gt;<br/>
+        
+       &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.25s&quot;&gt;&lt;/div&gt;<br/>
+        
+       &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.1s&quot;&gt;&lt;/div&gt;<br/>
+         
+      &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.2s&quot;&gt;&lt;/div&gt;<br/>
+         
+      &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.35s&quot;&gt;&lt;/div&gt;<br/>
+        
+       &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.12s&quot;&gt;&lt;/div&gt;<br/>
+        
+       &lt;div class=&quot;eq-bar&quot;
+style=&quot;animation-delay:0.28s&quot;&gt;&lt;/div&gt;<br/>
+        
+   &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- PROGRAMAÇÃO
+--&gt;<br/>
+&lt;section class=&quot;section programacao-section&quot;
+id=&quot;programacao&quot;&gt;<br/>
+    &lt;div class=&quot;container&quot;&gt;<br/>
+
+       &lt;div class=&quot;section-header&quot;&gt;<br/>
+           
+&lt;div class=&quot;section-badge&quot;&gt;PROGRAMAÇÃO&lt;/div&gt;<br/>
+
+           &lt;h2 class=&quot;section-title&quot;&gt;Grade de
+Programas&lt;/h2&gt;<br/>
+            &lt;p
+class=&quot;section-subtitle&quot;&gt;Confira nossa programação
+especial para cada momento do dia&lt;/p&gt;<br/>
+        &lt;/div&gt;<br/>
+
+       &lt;div class=&quot;programacao-grid&quot;
+id=&quot;programacaoGrid&quot;&gt;<br/>
+            &lt;div
+class=&quot;card-3d&quot; data-start=&quot;6&quot; data-end=&quot;10&quot;&gt;<br/>
+
+               &lt;span class=&quot;programa-time&quot;&gt;06:00 -
+10:00&lt;/span&gt;<br/>
+                &lt;div
+class=&quot;programa-name&quot;&gt;☀️ Celestial Manhã&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;programa-desc&quot;&gt;Comece o
+dia com energia! Os maiores sucessos dos anos 70, 80 e 90&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;programa-host&quot;&gt;&lt;i
+class=&quot;fas fa-microphone-alt&quot;&gt;&lt;/i&gt; DJ
+Gabriel&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;card-3d&quot; data-start=&quot;10&quot;
+data-end=&quot;14&quot;&gt;<br/>
+                &lt;span
+class=&quot;programa-time&quot;&gt;10:00 - 14:00&lt;/span&gt;<br/>
+  
+             &lt;div class=&quot;programa-name&quot;&gt;🎵 Conexão
+Musical&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-desc&quot;&gt;Hits internacionais e nacionais
+que marcaram gerações&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-host&quot;&gt;&lt;i class=&quot;fas
+fa-microphone-alt&quot;&gt;&lt;/i&gt; Ana Celestial&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d&quot;
+data-start=&quot;14&quot; data-end=&quot;18&quot;&gt;<br/>
+          
+     &lt;span class=&quot;programa-time&quot;&gt;14:00 -
+18:00&lt;/span&gt;<br/>
+                &lt;div
+class=&quot;programa-name&quot;&gt;🔥 Tarde Estelar&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;programa-desc&quot;&gt;Os hits
+mais quentes do momento e flashbacks inesquecíveis&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;programa-host&quot;&gt;&lt;i
+class=&quot;fas fa-microphone-alt&quot;&gt;&lt;/i&gt; DJ
+Rafael&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;card-3d&quot; data-start=&quot;18&quot;
+data-end=&quot;22&quot;&gt;<br/>
+                &lt;span
+class=&quot;programa-time&quot;&gt;18:00 - 22:00&lt;/span&gt;<br/>
+  
+             &lt;div class=&quot;programa-name&quot;&gt;🌙 Noite
+Celestial&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-desc&quot;&gt;Românticas e especiais para sua
+noite, com dedicatórias&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-host&quot;&gt;&lt;i class=&quot;fas
+fa-microphone-alt&quot;&gt;&lt;/i&gt; Fernanda Star&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d&quot;
+data-start=&quot;22&quot; data-end=&quot;2&quot;&gt;<br/>
+           
+    &lt;span class=&quot;programa-time&quot;&gt;22:00 - 02:00&lt;/span&gt;<br/>
+
+               &lt;div class=&quot;programa-name&quot;&gt;���
+Balada Galáctica&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-desc&quot;&gt;Dance, eletrônica e os melhores
+ritmos latinos&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-host&quot;&gt;&lt;i class=&quot;fas
+fa-microphone-alt&quot;&gt;&lt;/i&gt; DJ Cosmos&lt;/div&gt;<br/>
+    
+       &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d&quot;
+data-start=&quot;2&quot; data-end=&quot;6&quot;&gt;<br/>
+            
+   &lt;span class=&quot;programa-time&quot;&gt;02:00 - 06:00&lt;/span&gt;<br/>
+
+               &lt;div class=&quot;programa-name&quot;&gt;����
+Madrugada Zen&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-desc&quot;&gt;Músicas calmas, acústicas e MPB
+para relaxar&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;programa-host&quot;&gt;&lt;i class=&quot;fas
+fa-microphone-alt&quot;&gt;&lt;/i&gt; Automático&lt;/div&gt;<br/>
+  
+         &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- LOCUTORES
+--&gt;<br/>
+&lt;section class=&quot;section&quot; id=&quot;locutores&quot;&gt;<br/>
+
+   &lt;div class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;section-header&quot;&gt;<br/>
+            &lt;div
+class=&quot;section-badge&quot;&gt;EQUIPE&lt;/div&gt;<br/>
+          
+ &lt;h2 class=&quot;section-title&quot;&gt;Nossos Locutores&lt;/h2&gt;<br/>
+
+           &lt;p class=&quot;section-subtitle&quot;&gt;Conheça os
+talentos que fazem a Celestial Radio brilhar&lt;/p&gt;<br/>
+       
+&lt;/div&gt;<br/>
+        &lt;div class=&quot;locutores-grid&quot;&gt;<br/>
+
+           &lt;div class=&quot;card-3d locutor-card&quot;&gt;<br/>
+  
+             &lt;div class=&quot;locutor-avatar&quot;&gt;👨‍🎤&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;locutor-name&quot;&gt;DJ
+Gabriel&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;locutor-role&quot;&gt;Celestial Manhã&lt;/div&gt;<br/>
+ 
+              &lt;div class=&quot;locutor-social&quot;&gt;<br/>
+     
+              &lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                   
+&lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d
+locutor-card&quot;&gt;<br/>
+                &lt;div
+class=&quot;locutor-avatar&quot;&gt;👩‍🎤&lt;/div&gt;<br/>
+    
+           &lt;div class=&quot;locutor-name&quot;&gt;Ana
+Celestial&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;locutor-role&quot;&gt;Conexão Musical&lt;/div&gt;<br/>
+ 
+              &lt;div class=&quot;locutor-social&quot;&gt;<br/>
+     
+              &lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                   
+&lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d
+locutor-card&quot;&gt;<br/>
+                &lt;div
+class=&quot;locutor-avatar&quot;&gt;🎧&lt;/div&gt;<br/>
+           
+    &lt;div class=&quot;locutor-name&quot;&gt;DJ Rafael&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;locutor-role&quot;&gt;Tarde
+Estelar&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;locutor-social&quot;&gt;<br/>
+                    &lt;a
+href=&quot;#&quot;&gt;&lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d
+locutor-card&quot;&gt;<br/>
+                &lt;div
+class=&quot;locutor-avatar&quot;&gt;⭐&lt;/div&gt;<br/>
+            
+   &lt;div class=&quot;locutor-name&quot;&gt;Fernanda Star&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;locutor-role&quot;&gt;Noite
+Celestial&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;locutor-social&quot;&gt;<br/>
+                    &lt;a
+href=&quot;#&quot;&gt;&lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d
+locutor-card&quot;&gt;<br/>
+                &lt;div
+class=&quot;locutor-avatar&quot;&gt;🚀&lt;/div&gt;<br/>
+           
+    &lt;div class=&quot;locutor-name&quot;&gt;DJ Cosmos&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;locutor-role&quot;&gt;Balada
+Galáctica&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;locutor-social&quot;&gt;<br/>
+                    &lt;a
+href=&quot;#&quot;&gt;&lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot;&gt;&lt;i class=&quot;fab
+fa-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+                &lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- TOP 10
+--&gt;<br/>
+&lt;section class=&quot;section&quot; id=&quot;top&quot;&gt;<br/>
+
+   &lt;div class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;section-header&quot;&gt;<br/>
+            &lt;div
+class=&quot;section-badge&quot;&gt;RANKING&lt;/div&gt;<br/>
+         
+  &lt;h2 class=&quot;section-title&quot;&gt;🏆 Top 10 da
+Semana&lt;/h2&gt;<br/>
+            &lt;p class=&quot;section-subtitle&quot;&gt;As
+músicas mais pedidas na Celestial Radio&lt;/p&gt;<br/>
+       
+&lt;/div&gt;<br/>
+        &lt;div class=&quot;top-list&quot;
+id=&quot;topList&quot;&gt;&lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- PEDIDOS
+--&gt;<br/>
+&lt;section class=&quot;section&quot; id=&quot;pedidos&quot;&gt;<br/>
+
+   &lt;div class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;section-header&quot;&gt;<br/>
+            &lt;div
+class=&quot;section-badge&quot;&gt;INTERAÇÃO&lt;/div&gt;<br/>
+     
+      &lt;h2 class=&quot;section-title&quot;&gt;💌 Peça Sua
+Música&lt;/h2&gt;<br/>
+            &lt;p
+class=&quot;section-subtitle&quot;&gt;Envie seu pedido musical e
+dedicatória&lt;/p&gt;<br/>
+        &lt;/div&gt;<br/>
+        &lt;div
+class=&quot;pedido-grid&quot;&gt;<br/>
+            &lt;div
+class=&quot;card-3d&quot;&gt;<br/>
+                &lt;form
+id=&quot;formPedido&quot;&gt;<br/>
+                    &lt;div
+class=&quot;form-row&quot;&gt;<br/>
+                        &lt;div
+class=&quot;form-group&quot;&gt;<br/>
+                           
+&lt;label&gt;&lt;i class=&quot;fas fa-user&quot;&gt;&lt;/i&gt;
+Nome&lt;/label&gt;<br/>
+                            &lt;input
+type=&quot;text&quot; class=&quot;form-input&quot; id=&quot;pNome&quot;
+placeholder=&quot;Seu nome&quot; required&gt;<br/>
+                  
+     &lt;/div&gt;<br/>
+                        &lt;div
+class=&quot;form-group&quot;&gt;<br/>
+                           
+&lt;label&gt;&lt;i class=&quot;fas fa-city&quot;&gt;&lt;/i&gt;
+Cidade&lt;/label&gt;<br/>
+                            &lt;input
+type=&quot;text&quot; class=&quot;form-input&quot; id=&quot;pCidade&quot;
+placeholder=&quot;Sua cidade&quot;&gt;<br/>
+                       
+&lt;/div&gt;<br/>
+                    &lt;/div&gt;<br/>
+             
+      &lt;div class=&quot;form-row&quot;&gt;<br/>
+                   
+    &lt;div class=&quot;form-group&quot;&gt;<br/>
+                   
+        &lt;label&gt;&lt;i class=&quot;fas fa-music&quot;&gt;&lt;/i&gt;
+Música&lt;/label&gt;<br/>
+                            &lt;input
+type=&quot;text&quot; class=&quot;form-input&quot; id=&quot;pMusica&quot;
+placeholder=&quot;Nome da música&quot; required&gt;<br/>
+           
+            &lt;/div&gt;<br/>
+                        &lt;div
+class=&quot;form-group&quot;&gt;<br/>
+                           
+&lt;label&gt;&lt;i class=&quot;fas fa-microphone&quot;&gt;&lt;/i&gt;
+Artista&lt;/label&gt;<br/>
+                            &lt;input
+type=&quot;text&quot; class=&quot;form-input&quot; id=&quot;pArtista&quot;
+placeholder=&quot;Artista&quot; required&gt;<br/>
+                   
+    &lt;/div&gt;<br/>
+                    &lt;/div&gt;<br/>
+         
+          &lt;div class=&quot;form-group&quot;&gt;<br/>
+             
+          &lt;label&gt;&lt;i class=&quot;fas fa-heart&quot;&gt;&lt;/i&gt;
+Dedicatória&lt;/label&gt;<br/>
+                        &lt;textarea
+class=&quot;form-input&quot; id=&quot;pRecado&quot;
+placeholder=&quot;Deixe seu recado...&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;<br/>
+
+                   &lt;/div&gt;<br/>
+                    &lt;button
+type=&quot;submit&quot; class=&quot;submit-btn&quot;&gt;<br/>
+       
+                &lt;i class=&quot;fas fa-paper-plane&quot;&gt;&lt;/i&gt;
+ENVIAR PEDIDO<br/>
+                    &lt;/button&gt;<br/>
+         
+      &lt;/form&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;card-3d&quot;&gt;<br/>
+                &lt;h3
+style=&quot;color:white; margin-bottom:20px;
+font-family:'Montserrat',sans-serif;&quot;&gt;<br/>
+                 
+  &lt;i class=&quot;fas fa-list&quot;
+style=&quot;color:var(--celestial-2)&quot;&gt;&lt;/i&gt; Últimos
+Pedidos<br/>
+                &lt;/h3&gt;<br/>
+                &lt;div
+class=&quot;pedidos-lista&quot; id=&quot;pedidosLista&quot;&gt;<br/>
+
+                   &lt;div class=&quot;pedido-item&quot;&gt;<br/>
+   
+                    &lt;strong&gt;Maria - S��o Paulo&lt;/strong&gt;<br/>
+
+                       &lt;p&gt;🎵 Bohemian Rhapsody - Queen&lt;/p&gt;<br/>
+
+                       &lt;small&gt;&quot;Pra todos os fãs de
+rock!&quot;&lt;/small&gt;<br/>
+                    &lt;/div&gt;<br/>
+
+                   &lt;div class=&quot;pedido-item&quot;&gt;<br/>
+   
+                    &lt;strong&gt;João - Rio de Janeiro&lt;/strong&gt;<br/>
+
+                       &lt;p&gt;🎵 Evidências - Chitãozinho &amp;
+Xororó&lt;/p&gt;<br/>
+                        &lt;small&gt;&quot;Para
+minha esposa Ana&quot;&lt;/small&gt;<br/>
+                    &lt;/div&gt;<br/>
+
+                   &lt;div class=&quot;pedido-item&quot;&gt;<br/>
+   
+                    &lt;strong&gt;Pedro - Buenos Aires&lt;/strong&gt;<br/>
+
+                       &lt;p&gt;🎵 De Música Ligera - Soda
+Stereo&lt;/p&gt;<br/>
+                        &lt;small&gt;&quot;Viva
+o rock argentino!&quot;&lt;/small&gt;<br/>
+                   
+&lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+           
+&lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- STATS
+--&gt;<br/>
+&lt;section class=&quot;section&quot;&gt;<br/>
+    &lt;div
+class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;stats-grid&quot;&gt;<br/>
+            &lt;div
+class=&quot;card-3d stat-card&quot;&gt;<br/>
+                &lt;div
+class=&quot;stat-icon&quot;&gt;&lt;i class=&quot;fas
+fa-headphones&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+               
+&lt;div class=&quot;stat-number&quot; id=&quot;statOuvintes&quot;&gt;2.847&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;stat-label&quot;&gt;Ouvintes
+Online&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;card-3d stat-card&quot;&gt;<br/>
+               
+&lt;div class=&quot;stat-icon&quot;&gt;&lt;i class=&quot;fas
+fa-music&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;stat-number&quot;&gt;1.000+&lt;/div&gt;<br/>
+            
+   &lt;div class=&quot;stat-label&quot;&gt;Músicas no Acervo&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;card-3d
+stat-card&quot;&gt;<br/>
+                &lt;div class=&quot;stat-icon&quot;&gt;&lt;i
+class=&quot;fas fa-clock&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+       
+        &lt;div class=&quot;stat-number&quot;&gt;24/7&lt;/div&gt;<br/>
+
+               &lt;div class=&quot;stat-label&quot;&gt;No Ar
+Sempre&lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+           
+&lt;div class=&quot;card-3d stat-card&quot;&gt;<br/>
+               
+&lt;div class=&quot;stat-icon&quot;&gt;&lt;i class=&quot;fas
+fa-heart&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+                &lt;div
+class=&quot;stat-number&quot;&gt;25K+&lt;/div&gt;<br/>
+              
+ &lt;div class=&quot;stat-label&quot;&gt;Pedidos Atendidos&lt;/div&gt;<br/>
+
+           &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- CONTATO
+--&gt;<br/>
+&lt;section class=&quot;section&quot; id=&quot;contato&quot;&gt;<br/>
+
+   &lt;div class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;section-header&quot;&gt;<br/>
+            &lt;div
+class=&quot;section-badge&quot;&gt;FALE CONOSCO&lt;/div&gt;<br/>
+    
+       &lt;h2 class=&quot;section-title&quot;&gt;📞 Contato&lt;/h2&gt;<br/>
+
+       &lt;/div&gt;<br/>
+        &lt;div class=&quot;contato-grid&quot;&gt;<br/>
+
+           &lt;div&gt;<br/>
+                &lt;div
+class=&quot;contato-item&quot;&gt;<br/>
+                    &lt;div
+class=&quot;contato-icon&quot;&gt;&lt;i class=&quot;fab
+fa-whatsapp&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+                   
+&lt;div&gt;&lt;h4&gt;WhatsApp&lt;/h4&gt;&lt;p&gt;(11)
+99999-9999&lt;/p&gt;&lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+
+               &lt;div class=&quot;contato-item&quot;&gt;<br/>
+      
+             &lt;div class=&quot;contato-icon&quot;&gt;&lt;i
+class=&quot;fas fa-envelope&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+    
+              
+&lt;div&gt;&lt;h4&gt;E-mail&lt;/h4&gt;&lt;p&gt;contato@celestialradiotvweb.com&lt;/p&gt;&lt;/div&gt;<br/>
+
+               &lt;/div&gt;<br/>
+                &lt;div
+class=&quot;contato-item&quot;&gt;<br/>
+                    &lt;div
+class=&quot;contato-icon&quot;&gt;&lt;i class=&quot;fas
+fa-broadcast-tower&quot;&gt;&lt;/i&gt;&lt;/div&gt;<br/>
+             
+      &lt;div&gt;&lt;h4&gt;Estúdio&lt;/h4&gt;&lt;p&gt;São Paulo -
+SP, Brasil&lt;/p&gt;&lt;/div&gt;<br/>
+                &lt;/div&gt;<br/>
+
+               &lt;div class=&quot;social-grid&quot;&gt;<br/>
+       
+            &lt;a href=&quot;#&quot; class=&quot;social-link fb&quot;&gt;&lt;i
+class=&quot;fab fa-facebook-f&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+    
+               &lt;a href=&quot;#&quot; class=&quot;social-link
+ig&quot;&gt;&lt;i class=&quot;fab fa-instagram&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot; class=&quot;social-link
+tw&quot;&gt;&lt;i class=&quot;fab fa-x-twitter&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot; class=&quot;social-link
+yt&quot;&gt;&lt;i class=&quot;fab fa-youtube&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot; class=&quot;social-link
+tt&quot;&gt;&lt;i class=&quot;fab fa-tiktok&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+                   &lt;a href=&quot;#&quot; class=&quot;social-link
+wa&quot;&gt;&lt;i class=&quot;fab fa-whatsapp&quot;&gt;&lt;/i&gt;&lt;/a&gt;<br/>
+
+               &lt;/div&gt;<br/>
+            &lt;/div&gt;<br/>
+      
+     &lt;div class=&quot;card-3d&quot;&gt;<br/>
+                &lt;form
+id=&quot;formContato&quot;&gt;<br/>
+                    &lt;div
+class=&quot;form-group&quot;&gt;<br/>
+                        &lt;input
+type=&quot;text&quot; class=&quot;form-input&quot; placeholder=&quot;Seu
+nome&quot; required&gt;<br/>
+                    &lt;/div&gt;<br/>
+  
+                 &lt;div class=&quot;form-group&quot;&gt;<br/>
+      
+                 &lt;input type=&quot;email&quot; class=&quot;form-input&quot;
+placeholder=&quot;Seu e-mail&quot; required&gt;<br/>
+                
+   &lt;/div&gt;<br/>
+                    &lt;div class=&quot;form-group&quot;&gt;<br/>
+
+                       &lt;input type=&quot;text&quot;
+class=&quot;form-input&quot; placeholder=&quot;Assunto&quot;&gt;<br/>
+
+                   &lt;/div&gt;<br/>
+                    &lt;div
+class=&quot;form-group&quot;&gt;<br/>
+                       
+&lt;textarea class=&quot;form-input&quot; placeholder=&quot;Sua
+mensagem...&quot; rows=&quot;4&quot; required&gt;&lt;/textarea&gt;<br/>
+
+                   &lt;/div&gt;<br/>
+                    &lt;button
+type=&quot;submit&quot; class=&quot;submit-btn&quot;&gt;<br/>
+       
+                &lt;i class=&quot;fas fa-paper-plane&quot;&gt;&lt;/i&gt;
+ENVIAR<br/>
+                    &lt;/button&gt;<br/>
+               
+&lt;/form&gt;<br/>
+            &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+
+   &lt;/div&gt;<br/>
+&lt;/section&gt;<br/>
+<br/>
+&lt;!-- FOOTER
+--&gt;<br/>
+&lt;footer class=&quot;footer&quot;&gt;<br/>
+    &lt;div
+class=&quot;container&quot;&gt;<br/>
+        &lt;div
+class=&quot;footer-grid&quot;&gt;<br/>
+            &lt;div
+class=&quot;footer-col&quot;&gt;<br/>
+                &lt;h4&gt;✨
+Celestial Radio TV Web&lt;/h4&gt;<br/>
+                &lt;p&gt;A
+Rádio do Céu na Terra! Tocando os maiores sucessos das décadas de
+70, 80, 90, 2000 e atuais. Músicas internacionais, brasileiras e
+latino-americanas 24 horas.&lt;/p&gt;<br/>
+            &lt;/div&gt;<br/>
+
+           &lt;div class=&quot;footer-col&quot;&gt;<br/>
+            
+   &lt;h4&gt;Links&lt;/h4&gt;<br/>
+                &lt;a
+href=&quot;#home&quot;&gt;Início&lt;/a&gt;<br/>
+                &lt;a
+href=&quot;#programacao&quot;&gt;Programação&lt;/a&gt;<br/>
+       
+        &lt;a href=&quot;#locutores&quot;&gt;Locutores&lt;/a&gt;<br/>
+
+               &lt;a href=&quot;#pedidos&quot;&gt;Pedidos&lt;/a&gt;<br/>
+
+               &lt;a href=&quot;#contato&quot;&gt;Contato&lt;/a&gt;<br/>
+
+           &lt;/div&gt;<br/>
+            &lt;div class=&quot;footer-col&quot;&gt;<br/>
+
+               &lt;h4&gt;Legal&lt;/h4&gt;<br/>
+                &lt;a
+href=&quot;#&quot;&gt;Termos de Uso&lt;/a&gt;<br/>
+                &lt;a
+href=&quot;#&quot;&gt;Privacidade&lt;/a&gt;<br/>
+                &lt;a
+href=&quot;#&quot;&gt;ECAD&lt;/a&gt;<br/>
+                &lt;a
+href=&quot;#&quot;&gt;Anuncie&lt;/a&gt;<br/>
+            &lt;/div&gt;<br/>
+
+           &lt;div class=&quot;footer-col&quot;&gt;<br/>
+            
+   &lt;h4&gt;Apps&lt;/h4&gt;<br/>
+                &lt;a href=&quot;#&quot;&gt;📱
+Android&lt;/a&gt;<br/>
+                &lt;a href=&quot;#&quot;&gt;🍎
+iPhone&lt;/a&gt;<br/>
+                &lt;a href=&quot;#&quot;&gt;💻
+Windows&lt;/a&gt;<br/>
+                &lt;a href=&quot;#&quot;&gt;🔗
+Alexa&lt;/a&gt;<br/>
+            &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+
+       &lt;div class=&quot;footer-bottom&quot;&gt;<br/>
+           
+&lt;p&gt;© 2024 Celestial Radio TV Web - Todos os direitos
+reservados | A Rádio do Céu na Terra ✨&lt;/p&gt;<br/>
+       
+&lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+&lt;/footer&gt;<br/>
+<br/>
+&lt;!--
+CHAT --&gt;<br/>
+&lt;div class=&quot;chat-widget&quot;
+id=&quot;chatWidget&quot;&gt;<br/>
+    &lt;div class=&quot;chat-head&quot;
+id=&quot;chatHead&quot;&gt;<br/>
+        &lt;i class=&quot;fas
+fa-comments&quot;&gt;&lt;/i&gt; Chat Celestial<br/>
+        &lt;div
+class=&quot;chat-status&quot;&gt;&lt;span class=&quot;live-dot&quot;&gt;&lt;/span&gt;
+Online&lt;/div&gt;<br/>
+    &lt;/div&gt;<br/>
+    &lt;div
+class=&quot;chat-content&quot; id=&quot;chatContent&quot;&gt;<br/>
+  
+     &lt;div class=&quot;chat-msgs&quot; id=&quot;chatMsgs&quot;&gt;<br/>
+
+           &lt;div class=&quot;chat-msg-bubble sys&quot;&gt;Bem-vindo
+ao Chat da Celestial Radio! ✨&lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+
+       &lt;div class=&quot;chat-inputs&quot;&gt;<br/>
+           
+&lt;input type=&quot;text&quot; id=&quot;chatName&quot;
+placeholder=&quot;Seu nome&quot;&gt;<br/>
+            &lt;div
+class=&quot;chat-send-row&quot;&gt;<br/>
+                &lt;input
+type=&quot;text&quot; id=&quot;chatMsg&quot;
+placeholder=&quot;Mensagem...&quot;&gt;<br/>
+                &lt;button
+class=&quot;chat-send-btn&quot; id=&quot;chatSendBtn&quot;&gt;&lt;i
+class=&quot;fas fa-paper-plane&quot;&gt;&lt;/i&gt;&lt;/button&gt;<br/>
+
+           &lt;/div&gt;<br/>
+        &lt;/div&gt;<br/>
+   
+&lt;/div&gt;<br/>
+&lt;/div&gt;<br/>
+<br/>
+&lt;!-- MINI PLAYER
+--&gt;<br/>
+&lt;div class=&quot;mini-player&quot;&gt;<br/>
+    &lt;div
+class=&quot;mini-info&quot;&gt;<br/>
+        &lt;span
+class=&quot;live-dot&quot;&gt;&lt;/span&gt;<br/>
+        &lt;span
+id=&quot;miniTitle&quot;&gt;Celestial Radio TV Web&lt;/span&gt;<br/>
+
+   &lt;/div&gt;<br/>
+    &lt;button class=&quot;mini-btn&quot;
+onclick=&quot;togglePlay()&quot;&gt;<br/>
+        &lt;i class=&quot;fas
+fa-play&quot; id=&quot;miniIcon&quot;&gt;&lt;/i&gt;<br/>
+   
+&lt;/button&gt;<br/>
+&lt;/div&gt;<br/>
+<br/>
+&lt;!-- AUDIO --&gt;<br/>
+&lt;audio
+id=&quot;audio&quot; preload=&quot;none&quot;&gt;<br/>
+    &lt;source
+src=&quot;https://stream.zeno.fm/yn65fsaurfhvv&quot;
+type=&quot;audio/mpeg&quot;&gt;<br/>
+&lt;/audio&gt;<br/>
+<br/>
+&lt;script&gt;<br/>
+//
+================================================<br/>
+// ✨
+CELESTIAL RADIO TV WEB - JAVASCRIPT COMPLETO<br/>
+//
+================================================<br/>
+<br/>
+// ===
+BANCO DE MÚSICAS ===<br/>
+const SONGS = [<br/>
+    // INTERNACIONAIS
+70s<br/>
+    {t:&quot;Bohemian Rhapsody&quot;,a:&quot;Queen&quot;,y:1975},{t:&quot;Hotel
+California&quot;,a:&quot;Eagles&quot;,y:1977},<br/>
+    {t:&quot;Stairway
+to Heaven&quot;,a:&quot;Led Zeppelin&quot;,y:1971},{t:&quot;Imagine&quot;,a:&quot;John
+Lennon&quot;,y:1971},<br/>
+    {t:&quot;Stayin' Alive&quot;,a:&quot;Bee
+Gees&quot;,y:1977},{t:&quot;Dancing Queen&quot;,a:&quot;ABBA&quot;,y:1976},<br/>
+
+   {t:&quot;We Will Rock
+You&quot;,a:&quot;Queen&quot;,y:1977},{t:&quot;September&quot;,a:&quot;Earth
+Wind &amp; Fire&quot;,y:1978},<br/>
+    {t:&quot;I Will
+Survive&quot;,a:&quot;Gloria Gaynor&quot;,y:1978},{t:&quot;Don't Stop
+Me Now&quot;,a:&quot;Queen&quot;,y:1979},<br/>
+   
+{t:&quot;Superstition&quot;,a:&quot;Stevie
+Wonder&quot;,y:1972},{t:&quot;Dreams&quot;,a:&quot;Fleetwood
+Mac&quot;,y:1977},<br/>
+    {t:&quot;Free Bird&quot;,a:&quot;Lynyrd
+Skynyrd&quot;,y:1973},{t:&quot;YMCA&quot;,a:&quot;Village
+People&quot;,y:1978},<br/>
+    {t:&quot;Smoke on the Water&quot;,a:&quot;Deep
+Purple&quot;,y:1972},{t:&quot;Highway to Hell&quot;,a:&quot;AC/DC&quot;,y:1979},<br/>
+
+   // INTERNACIONAIS 80s<br/>
+    {t:&quot;Thriller&quot;,a:&quot;Michael
+Jackson&quot;,y:1982},{t:&quot;Billie Jean&quot;,a:&quot;Michael
+Jackson&quot;,y:1982},<br/>
+    {t:&quot;Like a
+Virgin&quot;,a:&quot;Madonna&quot;,y:1984},{t:&quot;Take On
+Me&quot;,a:&quot;a-ha&quot;,y:1985},<br/>
+    {t:&quot;Sweet Child O'
+Mine&quot;,a:&quot;Guns N' Roses&quot;,y:1987},{t:&quot;Livin' on a
+Prayer&quot;,a:&quot;Bon Jovi&quot;,y:1986},<br/>
+    {t:&quot;Every
+Breath You Take&quot;,a:&quot;The Police&quot;,y:1983},{t:&quot;With
+or Without You&quot;,a:&quot;U2&quot;,y:1987},<br/>
+   
+{t:&quot;Jump&quot;,a:&quot;Van Halen&quot;,y:1984},{t:&quot;The
+Final Countdown&quot;,a:&quot;Europe&quot;,y:1986},<br/>
+   
+{t:&quot;Africa&quot;,a:&quot;Toto&quot;,y:1982},{t:&quot;Eye of the
+Tiger&quot;,a:&quot;Survivor&quot;,y:1982},<br/>
+    {t:&quot;Purple
+Rain&quot;,a:&quot;Prince&quot;,y:1984},{t:&quot;Sweet
+Dreams&quot;,a:&quot;Eurythmics&quot;,y:1983},<br/>
+    {t:&quot;I
+Wanna Dance with Somebody&quot;,a:&quot;Whitney Houston&quot;,y:1987},<br/>
+
+   {t:&quot;Careless Whisper&quot;,a:&quot;George Michael&quot;,y:1984},<br/>
+
+   {t:&quot;Blue Monday&quot;,a:&quot;New Order&quot;,y:1983},{t:&quot;Just
+Like Heaven&quot;,a:&quot;The Cure&quot;,y:1987},<br/>
+    //
+INTERNACIONAIS 90s<br/>
+    {t:&quot;Smells Like Teen
+Spirit&quot;,a:&quot;Nirvana&quot;,y:1991},{t:&quot;Wonderwall&quot;,a:&quot;Oasis&quot;,y:1995},<br/>
+
+   {t:&quot;Creep&quot;,a:&quot;Radiohead&quot;,y:1993},{t:&quot;Under
+the Bridge&quot;,a:&quot;Red Hot Chili Peppers&quot;,y:1992},<br/>
+  
+ {t:&quot;Zombie&quot;,a:&quot;The Cranberries&quot;,y:1994},{t:&quot;Losing
+My Religion&quot;,a:&quot;R.E.M.&quot;,y:1991},<br/>
+    {t:&quot;I
+Will Always Love You&quot;,a:&quot;Whitney Houston&quot;,y:1992},<br/>
+
+   {t:&quot;My Heart Will Go On&quot;,a:&quot;Celine Dion&quot;,y:1997},<br/>
+
+   {t:&quot;...Baby One More Time&quot;,a:&quot;Britney
+Spears&quot;,y:1999},<br/>
+    {t:&quot;Wannabe&quot;,a:&quot;Spice
+Girls&quot;,y:1996},{t:&quot;I Want It That Way&quot;,a:&quot;Backstreet
+Boys&quot;,y:1999},<br/>
+    {t:&quot;Gangsta's
+Paradise&quot;,a:&quot;Coolio&quot;,y:1995},{t:&quot;Iris&quot;,a:&quot;Goo
+Goo Dolls&quot;,y:1998},<br/>
+    {t:&quot;Bitter Sweet
+Symphony&quot;,a:&quot;The Verve&quot;,y:1997},<br/>
+    {t:&quot;No
+Scrubs&quot;,a:&quot;TLC&quot;,y:1999},{t:&quot;Smooth&quot;,a:&quot;Santana
+ft. Rob Thomas&quot;,y:1999},<br/>
+    // INTERNACIONAIS 2000+<br/>
+ 
+  {t:&quot;Blinding Lights&quot;,a:&quot;The
+Weeknd&quot;,y:2020},{t:&quot;Shape of You&quot;,a:&quot;Ed
+Sheeran&quot;,y:2017},<br/>
+    {t:&quot;Rolling in the
+Deep&quot;,a:&quot;Adele&quot;,y:2011},{t:&quot;Uptown Funk&quot;,a:&quot;Bruno
+Mars&quot;,y:2014},<br/>
+    {t:&quot;Despacito&quot;,a:&quot;Luis
+Fonsi ft. Daddy Yankee&quot;,y:2017},{t:&quot;Shallow&quot;,a:&quot;Lady
+Gaga&quot;,y:2018},<br/>
+    {t:&quot;Bad Romance&quot;,a:&quot;Lady
+Gaga&quot;,y:2009},{t:&quot;Poker Face&quot;,a:&quot;Lady
+Gaga&quot;,y:2008},<br/>
+    {t:&quot;Someone Like
+You&quot;,a:&quot;Adele&quot;,y:2011},{t:&quot;Hello&quot;,a:&quot;Adele&quot;,y:2015},<br/>
+
+   {t:&quot;Flowers&quot;,a:&quot;Miley
+Cyrus&quot;,y:2023},{t:&quot;Anti-Hero&quot;,a:&quot;Taylor
+Swift&quot;,y:2022},<br/>
+    {t:&quot;Levitating&quot;,a:&quot;Dua
+Lipa&quot;,y:2020},{t:&quot;As It Was&quot;,a:&quot;Harry
+Styles&quot;,y:2022},<br/>
+    {t:&quot;Happy&quot;,a:&quot;Pharrell
+Williams&quot;,y:2013},{t:&quot;Viva la Vida&quot;,a:&quot;Coldplay&quot;,y:2008},<br/>
+
+   {t:&quot;Get Lucky&quot;,a:&quot;Daft Punk ft.
+Pharrell&quot;,y:2013},{t:&quot;Wake Me Up&quot;,a:&quot;Avicii&quot;,y:2013},<br/>
+
+   {t:&quot;Dance Monkey&quot;,a:&quot;Tones and
+I&quot;,y:2019},{t:&quot;Stay&quot;,a:&quot;Kid LAROI &amp; Justin
+Bieber&quot;,y:2021},<br/>
+    // BRASIL 70s-80s<br/>
+   
+{t:&quot;Constru��ão&quot;,a:&quot;Chico
+Buarque&quot;,y:1971},{t:&quot;Ouro de Tolo&quot;,a:&quot;Raul
+Seixas&quot;,y:1973},<br/>
+    {t:&quot;Maluco Beleza&quot;,a:&quot;Raul
+Seixas&quot;,y:1977},{t:&quot;Metamorfose Ambulante&quot;,a:&quot;Raul
+Seixas&quot;,y:1973},<br/>
+    {t:&quot;Azul da Cor do Mar&quot;,a:&quot;Tim
+Maia&quot;,y:1970},{t:&quot;Gostava Tanto de Você&quot;,a:&quot;Tim
+Maia&quot;,y:1973},<br/>
+    {t:&quot;Detalhes&quot;,a:&quot;Roberto
+Carlos&quot;,y:1971},{t:&quot;Amigo&quot;,a:&quot;Roberto
+Carlos&quot;,y:1977},<br/>
+   
+{t:&quot;Alucinação&quot;,a:&quot;Belchior&quot;,y:1976},{t:&quot;Como
+Nossos Pais&quot;,a:&quot;Elis Regina&quot;,y:1976},<br/>
+   
+{t:&quot;Travessia&quot;,a:&quot;Milton
+Nascimento&quot;,y:1967},{t:&quot;Sampa&quot;,a:&quot;Caetano
+Veloso&quot;,y:1978},<br/>
+   
+{t:&quot;Aquarela&quot;,a:&quot;Toquinho&quot;,y:1983},{t:&quot;Garota
+de Ipanema&quot;,a:&quot;Tom Jobim&quot;,y:1962},<br/>
+    // BRASIL
+80s-90s<br/>
+    {t:&quot;Pais e Filhos&quot;,a:&quot;Legião
+Urbana&quot;,y:1989},{t:&quot;Tempo Perdido&quot;,a:&quot;Legião
+Urbana&quot;,y:1986},<br/>
+    {t:&quot;Eduardo e Mônica&quot;,a:&quot;Legião
+Urbana&quot;,y:1986},{t:&quot;Faroeste Caboclo&quot;,a:&quot;Legião
+Urbana&quot;,y:1987},<br/>
+    {t:&quot;Pro Dia Nascer
+Feliz&quot;,a:&quot;Barão
+Vermelho&quot;,y:1984},{t:&quot;Exagerado&quot;,a:&quot;Cazuza&quot;,y:1985},<br/>
+
+   {t:&quot;O Tempo Não Para&quot;,a:&quot;Cazuza&quot;,y:1988},{t:&quot;Como
+Uma Onda&quot;,a:&quot;Lulu Santos&quot;,y:1983},<br/>
+    {t:&quot;Tempos
+Modernos&quot;,a:&quot;Lulu
+Santos&quot;,y:1982},{t:&quot;Comida&quot;,a:&quot;Titãs&quot;,y:1987},<br/>
+
+   {t:&quot;Alagados&quot;,a:&quot;Paralamas do
+Sucesso&quot;,y:1986},{t:&quot;Meu Erro&quot;,a:&quot;Paralamas&quot;,y:1984},<br/>
+
+   {t:&quot;Inútil&quot;,a:&quot;Ultraje a Rigor&quot;,y:1985},{t:&quot;Rádio
+Pirata&quot;,a:&quot;RPM&quot;,y:1986},<br/>
+   
+{t:&quot;Evidências&quot;,a:&quot;Chitãozinho &amp;
+Xororó&quot;,y:1990},{t:&quot;Anna Júlia&quot;,a:&quot;Los
+Hermanos&quot;,y:1999},<br/>
+    {t:&quot;Cheia de Manias&quot;,a:&quot;Raça
+Negra&quot;,y:1993},{t:&quot;Garota Nacional&quot;,a:&quot;Skank&quot;,y:1996},<br/>
+
+   {t:&quot;Pelados em Santos&quot;,a:&quot;Mamonas
+Assassinas&quot;,y:1995},<br/>
+    // BRASIL 2000+<br/>
+    {t:&quot;Velha
+Infância&quot;,a:&quot;Tribalistas&quot;,y:2002},{t:&quot;Epitáfio&quot;,a:&quot;Titãs&quot;,y:2001},<br/>
+
+   {t:&quot;Amor Pra Recomeçar&quot;,a:&quot;Frejat&quot;,y:2001},{t:&quot;Só
+Hoje&quot;,a:&quot;Jota Quest&quot;,y:1999},<br/>
+    {t:&quot;Hear
+Me Now&quot;,a:&quot;Alok &amp; Bruno Martini&quot;,y:2016},{t:&quot;Vai
+Malandra&quot;,a:&quot;Anitta&quot;,y:2017},<br/>
+   
+{t:&quot;Envolver&quot;,a:&quot;Anitta&quot;,y:2022},{t:&quot;Ai Se
+Eu Te Pego&quot;,a:&quot;Michel Teló&quot;,y:2011},<br/>
+   
+{t:&quot;Trem Bala&quot;,a:&quot;Ana Vilela&quot;,y:2017},{t:&quot;O
+Sol&quot;,a:&quot;Vitor Kley&quot;,y:2017},<br/>
+    {t:&quot;Trevo
+(Tu)&quot;,a:&quot;Anavitória&quot;,y:2017},{t:&quot;Deixa a Vida Me
+Levar&quot;,a:&quot;Zeca Pagodinho&quot;,y:2002},<br/>
+   
+{t:&quot;K.O.&quot;,a:&quot;Pabllo Vittar&quot;,y:2017},{t:&quot;Deus
+É Mulher&quot;,a:&quot;IZA&quot;,y:2018},<br/>
+    // AMÉRICA DO
+SUL<br/>
+    {t:&quot;De Música Ligera&quot;,a:&quot;Soda
+Stereo&quot;,y:1990},{t:&quot;Persiana Americana&quot;,a:&quot;Soda
+Stereo&quot;,y:1986},<br/>
+    {t:&quot;Lamento
+Boliviano&quot;,a:&quot;Enanitos Verdes&quot;,y:1994},{t:&quot;Los
+Dinosaurios&quot;,a:&quot;Charly García&quot;,y:1983},<br/>
+   
+{t:&quot;La Voz de los 80&quot;,a:&quot;Los
+Prisioneros&quot;,y:1984},{t:&quot;Tren al Sur&quot;,a:&quot;Los
+Prisioneros&quot;,y:1990},<br/>
+    {t:&quot;Color
+Esperanza&quot;,a:&quot;Diego Torres&quot;,y:2001},{t:&quot;Gracias a
+la Vida&quot;,a:&quot;Mercedes Sosa&quot;,y:1971},<br/>
+    {t:&quot;Waka
+Waka&quot;,a:&quot;Shakira&quot;,y:2010},{t:&quot;Hips Don't
+Lie&quot;,a:&quot;Shakira&quot;,y:2006},<br/>
+    {t:&quot;La Camisa
+Negra&quot;,a:&quot;Juanes&quot;,y:2004},{t:&quot;A Dios le
+Pido&quot;,a:&quot;Juanes&quot;,y:2002},<br/>
+   
+{t:&quot;Gasolina&quot;,a:&quot;Daddy Yankee&quot;,y:2004},{t:&quot;Vivir
+Mi Vida&quot;,a:&quot;Marc Anthony&quot;,y:2013},<br/>
+   
+{t:&quot;Tusa&quot;,a:&quot;Karol G &amp; Nicki
+Minaj&quot;,y:2019},{t:&quot;Dákiti&quot;,a:&quot;Bad
+Bunny&quot;,y:2020},<br/>
+    {t:&quot;Bzrp Session #53&quot;,a:&quot;Shakira
+&amp; Bizarrap&quot;,y:2023},{t:&quot;TQG&quot;,a:&quot;Karol G &amp;
+Shakira&quot;,y:2023},<br/>
+    {t:&quot;Corazón
+Espinado&quot;,a:&quot;Maná&quot;,y:1999},{t:&quot;Rayando el
+Sol&quot;,a:&quot;Maná&quot;,y:1992},<br/>
+   
+{t:&quot;Crimen&quot;,a:&quot;Gustavo Cerati&quot;,y:2006},{t:&quot;El
+Amor Despu��s del Amor&quot;,a:&quot;Fito Páez&quot;,y:1992},<br/>
+
+   {t:&quot;Ojalá Que Llueva Café&quot;,a:&quot;Juan Luis
+Guerra&quot;,y:1989},{t:&quot;Obsesión&quot;,a:&quot;Aventura&quot;,y:2002}<br/>
+];<br/>
+<br/>
+//
+=== ELEMENTS ===<br/>
+const audio =
+document.getElementById('audio');<br/>
+const playBtn =
+document.getElementById('playBtn');<br/>
+const playIcon =
+document.getElementById('playIcon');<br/>
+const miniIcon =
+document.getElementById('miniIcon');<br/>
+const albumArt =
+document.getElementById('albumArt');<br/>
+const equalizer =
+document.getElementById('equalizer');<br/>
+const trackTitle =
+document.getElementById('trackTitle');<br/>
+const trackArtist =
+document.getElementById('trackArtist');<br/>
+const trackProgram =
+document.getElementById('trackProgram');<br/>
+const miniTitle =
+document.getElementById('miniTitle');<br/>
+const volSlider =
+document.getElementById('volSlider');<br/>
+const volValue =
+document.getElementById('volValue');<br/>
+const volIcon =
+document.getElementById('volIcon');<br/>
+<br/>
+let isPlaying =
+false;<br/>
+let currentIndex = 0;<br/>
+let shuffled =
+[...SONGS].sort(() =&gt; Math.random() - 0.5);<br/>
+let prevVol =
+80;<br/>
+<br/>
+// === STARS ===<br/>
+(function createStars() {<br/>
+ 
+  const bg = document.getElementById('starsBg');<br/>
+    for (let i
+= 0; i &lt; 150; i++) {<br/>
+        const s =
+document.createElement('div');<br/>
+        s.className = 'star';<br/>
+
+       const size = Math.random() * 2 + 1;<br/>
+       
+s.style.cssText =
+`width:${size}px;height:${size}px;top:${Math.random()*100}%;left:${Math.random()*100}%;--duration:${Math.random()*3+2}s;animation-delay:${Math.random()*5}s;`;<br/>
+
+       bg.appendChild(s);<br/>
+    }<br/>
+})();<br/>
+<br/>
+// === TOP
+10 ===<br/>
+(function renderTop() {<br/>
+    const top10 =
+shuffled.slice(0, 10);<br/>
+    const container =
+document.getElementById('topList');<br/>
+    container.innerHTML =
+top10.map((s, i) =&gt; `<br/>
+        &lt;div class=&quot;top-item&quot;&gt;<br/>
+
+           &lt;div class=&quot;top-rank&quot;&gt;${i + 1}&lt;/div&gt;<br/>
+
+           &lt;div
+class=&quot;top-info&quot;&gt;&lt;strong&gt;${s.t}&lt;/strong&gt;&lt;span&gt;${s.a}
+(${s.y})&lt;/span&gt;&lt;/div&gt;<br/>
+            &lt;div
+class=&quot;top-bar&quot;&gt;&lt;div class=&quot;top-fill&quot;
+style=&quot;width:${100 - i * 8}%&quot;&gt;&lt;/div&gt;&lt;/div&gt;<br/>
+
+       &lt;/div&gt;<br/>
+    `).join('');<br/>
+})();<br/>
+<br/>
+//
+=== PLAYER ===<br/>
+function togglePlay() {<br/>
+    if (isPlaying)
+{<br/>
+        audio.pause();<br/>
+        playIcon.className = 'fas
+fa-play';<br/>
+        miniIcon.className = 'fas fa-play';<br/>
+     
+  albumArt.classList.remove('playing');<br/>
+       
+equalizer.classList.remove('active');<br/>
+       
+playBtn.classList.remove('active');<br/>
+    } else {<br/>
+       
+audio.play().then(() =&gt; {<br/>
+            playIcon.className =
+'fas fa-pause';<br/>
+            miniIcon.className = 'fas
+fa-pause';<br/>
+            albumArt.classList.add('playing');<br/>
+ 
+          equalizer.classList.add('active');<br/>
+           
+playBtn.classList.add('active');<br/>
+        }).catch(e =&gt;
+notify('⚠️ Erro ao conectar. Tente novamente.', 'error'));<br/>
+ 
+  }<br/>
+    isPlaying = !isPlaying;<br/>
+}<br/>
+<br/>
+// === VOLUME
+===<br/>
+audio.volume = 0.8;<br/>
+volSlider.addEventListener('input',
+e =&gt; {<br/>
+    const v = e.target.value / 100;<br/>
+   
+audio.volume = v;<br/>
+    volValue.textContent = e.target.value +
+'%';<br/>
+    prevVol = e.target.value;<br/>
+    volIcon.className =
+v === 0 ? 'fas fa-volume-mute' : v &lt; 0.5 ? 'fas fa-volume-down' :
+'fas fa-volume-up';<br/>
+});<br/>
+<br/>
+function toggleMute() {<br/>
+
+   if (audio.volume &gt; 0) {<br/>
+        prevVol =
+volSlider.value;<br/>
+        audio.volume = 0; volSlider.value = 0;<br/>
+
+       volValue.textContent = '0%';<br/>
+        volIcon.className =
+'fas fa-volume-mute';<br/>
+    } else {<br/>
+        audio.volume =
+prevVol / 100;<br/>
+        volSlider.value = prevVol;<br/>
+       
+volValue.textContent = prevVol + '%';<br/>
+        volIcon.className
+= 'fas fa-volume-up';<br/>
+    }<br/>
+}<br/>
+<br/>
+// === NOW PLAYING
+===<br/>
+function updateTrack() {<br/>
+    const s =
+shuffled[currentIndex];<br/>
+    trackTitle.textContent = s.t;<br/>
+ 
+  trackArtist.textContent = `${s.a} (${s.y})`;<br/>
+   
+miniTitle.textContent = `${s.t} - ${s.a}`;<br/>
+    document.title =
+`���� ${s.t} - ${s.a} | Celestial Radio TV
+Web`;<br/>
+}<br/>
+<br/>
+setInterval(() =&gt; {<br/>
+    currentIndex
+= (currentIndex + 1) % shuffled.length;<br/>
+    if (currentIndex ===
+0) shuffled.sort(() =&gt; Math.random() - 0.5);<br/>
+   
+updateTrack();<br/>
+}, 25000);<br/>
+updateTrack();<br/>
+<br/>
+// ===
+PROGRAMAÇÃO ATIVA ===<br/>
+function updateProgramacao() {<br/>
+   
+const h = new Date().getHours();<br/>
+   
+document.querySelectorAll('#programacaoGrid .card-3d').forEach(card
+=&gt; {<br/>
+        const s = parseInt(card.dataset.start), e =
+parseInt(card.dataset.end);<br/>
+        const isActive = e &gt; s ?
+(h &gt;= s &amp;&amp; h &lt; e) : (h &gt;= s || h &lt; e);<br/>
+     
+  card.querySelector('.programa-live')?.remove();<br/>
+        if
+(isActive) {<br/>
+            const badge =
+document.createElement('span');<br/>
+            badge.className =
+'programa-live';<br/>
+            badge.textContent = '🔴 AO
+VIVO';<br/>
+            card.appendChild(badge);<br/>
+           
+card.style.borderColor = 'rgba(255, 0, 0, 0.3)';<br/>
+           
+trackProgram.textContent = '🌟 ' +
+card.querySelector('.programa-name').textContent;<br/>
+        } else
+{<br/>
+            card.style.borderColor = '';<br/>
+        }<br/>
+ 
+  });<br/>
+}<br/>
+updateProgramacao();<br/>
+setInterval(updateProgramacao,
+60000);<br/>
+<br/>
+// === OUVINTES ===<br/>
+function updateOuvintes()
+{<br/>
+    const n = 2500 + Math.floor(Math.random() * 700);<br/>
+   
+['heroOuvintes', 'statOuvintes'].forEach(id =&gt; {<br/>
+       
+const el = document.getElementById(id);<br/>
+        if (el)
+el.textContent = n.toLocaleString();<br/>
+   
+});<br/>
+}<br/>
+setInterval(updateOuvintes, 8000);<br/>
+<br/>
+// ===
+HEADER SCROLL ===<br/>
+window.addEventListener('scroll', () =&gt; {<br/>
+
+   document.getElementById('header').classList.toggle('scrolled',
+window.scrollY &gt; 50);<br/>
+});<br/>
+<br/>
+// === MOBILE MENU
+===<br/>
+document.getElementById('menuToggle').addEventListener('click',
+() =&gt; {<br/>
+   
+document.getElementById('nav').classList.toggle('active');<br/>
+});<br/>
+<br/>
+document.querySelectorAll('.nav
+a').forEach(a =&gt; {<br/>
+    a.addEventListener('click', () =&gt;
+document.getElementById('nav').classList.remove('active'));<br/>
+});<br/>
+<br/>
+//
+=== CHAT ===<br/>
+let chatOpen =
+false;<br/>
+document.getElementById('chatHead').addEventListener('click',
+() =&gt; {<br/>
+    chatOpen = !chatOpen;<br/>
+   
+document.getElementById('chatContent').classList.toggle('open',
+chatOpen);<br/>
+});<br/>
+<br/>
+function sendChat() {<br/>
+    const
+name = document.getElementById('chatName').value.trim() ||
+'Anônimo';<br/>
+    const msg =
+document.getElementById('chatMsg').value.trim();<br/>
+    if (!msg)
+return;<br/>
+    const div = document.createElement('div');<br/>
+   
+div.className = 'chat-msg-bubble';<br/>
+    div.innerHTML = `&lt;span
+class=&quot;sender&quot;&gt;${esc(name)}&lt;/span&gt;${esc(msg)}`;<br/>
+
+   document.getElementById('chatMsgs').appendChild(div);<br/>
+   
+document.getElementById('chatMsgs').scrollTop = 99999;<br/>
+   
+document.getElementById('chatMsg').value = '';<br/>
+    <br/>
+   
+setTimeout(() =&gt; {<br/>
+        const r = ['✨ Que legal!','🎵
+Continue ouvindo!','❤️ Obrigado!','🌟 Valeu!','🔥
+Show!'][Math.floor(Math.random()*5)];<br/>
+        const d =
+document.createElement('div');<br/>
+        d.className =
+'chat-msg-bubble sys';<br/>
+        d.textContent = r;<br/>
+       
+document.getElementById('chatMsgs').appendChild(d);<br/>
+       
+document.getElementById('chatMsgs').scrollTop = 99999;<br/>
+    },
+1500);<br/>
+}<br/>
+<br/>
+document.getElementById('chatSendBtn').addEventListener('click',
+sendChat);<br/>
+document.getElementById('chatMsg').addEventListener('keypress',
+e =&gt; { if (e.key === 'Enter') sendChat(); });<br/>
+<br/>
+// ===
+PEDIDOS
+===<br/>
+document.getElementById('formPedido').addEventListener('submit',
+e =&gt; {<br/>
+    e.preventDefault();<br/>
+    const n =
+document.getElementById('pNome').value;<br/>
+    const c =
+document.getElementById('pCidade').value;<br/>
+    const m =
+document.getElementById('pMusica').value;<br/>
+    const a =
+document.getElementById('pArtista').value;<br/>
+    const r =
+document.getElementById('pRecado').value;<br/>
+    const div =
+document.createElement('div');<br/>
+    div.className =
+'pedido-item';<br/>
+    div.innerHTML = `&lt;strong&gt;${esc(n)}${c?'
+- '+esc(c):''}&lt;/strong&gt;&lt;p&gt;🎵 ${esc(m)} -
+${esc(a)}&lt;/p&gt;${r?`&lt;small&gt;&quot;${esc(r)}&quot;&lt;/small&gt;`:''}`;<br/>
+
+   document.getElementById('pedidosLista').insertBefore(div,
+document.getElementById('pedidosLista').firstChild);<br/>
+   
+e.target.reset();<br/>
+    notify('✅ Pedido enviado com
+sucesso!');<br/>
+});<br/>
+<br/>
+document.getElementById('formContato').addEventListener('submit',
+e =&gt; {<br/>
+    e.preventDefault();<br/>
+    notify('✅ Mensagem
+enviada! Obrigado!');<br/>
+    e.target.reset();<br/>
+});<br/>
+<br/>
+//
+=== NOTIFY ===<br/>
+function notify(msg, type='success') {<br/>
+   
+const n = document.createElement('div');<br/>
+    n.style.cssText =
+`position:fixed;top:90px;right:20px;padding:15px
+25px;border-radius:15px;color:white;font-family:'Poppins',sans-serif;font-size:0.9rem;z-index:10000;max-width:350px;box-shadow:0
+10px 40px
+rgba(0,0,0,0.4);background:${type==='error'?'linear-gradient(135deg,#e74c3c,#e67e22)':'linear-gradient(135deg,#7B2FBE,#3B82F6)'};animation:slideIn
+0.5s ease;`;<br/>
+    n.textContent = msg;<br/>
+   
+document.body.appendChild(n);<br/>
+    setTimeout(() =&gt; {
+n.style.opacity = '0'; n.style.transition = 'all 0.5s'; setTimeout(()
+=&gt; n.remove(), 500); }, 3000);<br/>
+}<br/>
+<br/>
+// === KEYBOARD
+===<br/>
+document.addEventListener('keydown', e =&gt; {<br/>
+    if
+(e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')
+return;<br/>
+    if (e.code === 'Space') { e.preventDefault();
+togglePlay(); }<br/>
+    if (e.code === 'KeyM') toggleMute();<br/>
+});<br/>
+<br/>
+//
+=== SCROLL ANIMATION ===<br/>
+const obs = new
+IntersectionObserver(entries =&gt; {<br/>
+    entries.forEach(e =&gt;
+{<br/>
+        if (e.isIntersecting) {<br/>
+           
+e.target.style.opacity = '1';<br/>
+           
+e.target.style.transform = 'perspective(800px) rotateX(0deg)
+translateY(0)';<br/>
+            obs.unobserve(e.target);<br/>
+      
+ }<br/>
+    });<br/>
+}, { threshold: 0.1
+});<br/>
+<br/>
+document.querySelectorAll('.card-3d, .stat-card,
+.top-item').forEach(el =&gt; {<br/>
+    el.style.opacity = '0';<br/>
+
+   el.style.transition = 'all 0.6s ease';<br/>
+   
+obs.observe(el);<br/>
+});<br/>
+<br/>
+// === RECONNECT
+===<br/>
+audio.addEventListener('error', () =&gt; {<br/>
+    if
+(isPlaying) { notify('⚠️ Reconectando...','error'); setTimeout(()
+=&gt; { audio.load(); audio.play().catch(()=&gt;{}); }, 5000);
+}<br/>
+});<br/>
+<br/>
+function esc(t) { const d =
+document.createElement('div'); d.textContent = t; return d.innerHTML;
+}<br/>
+<br/>
+console.log('%c✨ CELESTIAL RADIO TV WEB',
+'font-size:20px;font-weight:bold;color:#7B2FBE;');<br/>
+console.log('%c🎵
+A Rádio do Céu na Terra!',
+'font-size:14px;color:#FFD700;');<br/>
+&lt;/script&gt;<br/>
+&lt;/body&gt;<br/>
+&lt;/html&gt;</p>
+</body>
+</html>
